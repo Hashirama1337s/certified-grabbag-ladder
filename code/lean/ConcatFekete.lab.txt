@@ -1,0 +1,29 @@
+lean: <lab>/zeroerror/lean/concatfekete.lean  sha256 a400834842608dda  26 theorem(s): ZeroError.step_le, ZeroError.run_le, ZeroError.run_length, ZeroError.run_append, ZeroError.ZE_prod, ZeroError.card_prod, ZeroError.ZE_card_le, ZeroError.ZE_singleton, ZeroError.alpha_bdd, ZeroError.le_alpha, ZeroError.alpha_spec, ZeroError.alpha_pos, ZeroError.alpha_le, ZeroError.alpha_supermul, ZeroError.fekete_alpha, ZeroError.mem_reach, ZeroError.code_check, ZeroError.code_len, ZeroError.code_nodup, ZeroError.code_ZE, ZeroError.code_card, ZeroError.alpha_11_ge_16, ZeroError.log2_16_div_11, ZeroError.four_elevenths_gt_third, ZeroError.not_ZE_00_11, ZeroError.CJ21_ge_4_11
+  ok   ZeroError.step_le  axioms: propext, Quot.sound
+  ok   ZeroError.run_le  axioms: propext, Quot.sound
+  ok   ZeroError.run_length  axioms: propext
+  ok   ZeroError.run_append  axioms: propext, Classical.choice, Quot.sound
+  ok   ZeroError.ZE_prod  axioms: propext, Classical.choice, Quot.sound
+  ok   ZeroError.card_prod  axioms: propext, Classical.choice, Quot.sound
+  ok   ZeroError.ZE_card_le  axioms: propext, Classical.choice, Quot.sound
+  ok   ZeroError.ZE_singleton  axioms: propext, Classical.choice, Quot.sound
+  ok   ZeroError.alpha_bdd  axioms: propext, Classical.choice, Quot.sound
+  ok   ZeroError.le_alpha  axioms: propext, Classical.choice, Quot.sound
+  ok   ZeroError.alpha_spec  axioms: propext, Classical.choice, Quot.sound
+  ok   ZeroError.alpha_pos  axioms: propext, Classical.choice, Quot.sound
+  ok   ZeroError.alpha_le  axioms: propext, Classical.choice, Quot.sound
+  ok   ZeroError.alpha_supermul  axioms: propext, Classical.choice, Quot.sound
+  ok   ZeroError.fekete_alpha  axioms: propext, Classical.choice, Quot.sound
+  ok   ZeroError.mem_reach  axioms: propext, Classical.choice, Quot.sound
+  ok   ZeroError.code_check  axioms: propext
+  ok   ZeroError.code_len  axioms: none
+  ok   ZeroError.code_nodup  axioms: none
+  ok   ZeroError.code_ZE  axioms: propext, Classical.choice, Quot.sound
+  ok   ZeroError.code_card  axioms: propext, Classical.choice, Quot.sound
+  ok   ZeroError.alpha_11_ge_16  axioms: propext, Classical.choice, Quot.sound
+  ok   ZeroError.log2_16_div_11  axioms: propext, Classical.choice, Quot.sound
+  ok   ZeroError.four_elevenths_gt_third  axioms: propext, Classical.choice, Quot.sound
+  ok   ZeroError.not_ZE_00_11  axioms: propext, Classical.choice, Quot.sound
+  ok   ZeroError.CJ21_ge_4_11  axioms: propext, Classical.choice, Quot.sound
+PASS  lean ce3de1f7ab  21 s  - checked by Lean's kernel. This proves the statement AS WRITTEN in Lean; a second seat must confirm it matches the claim (lean-check skill). Cite with `settle ... --lean ce3de1f7ab`.
+memcap: exit 0, peak 9.08 GB of 12.00 GB cap

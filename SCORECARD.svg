@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="482" font-family="Segoe UI,Helvetica,Arial,sans-serif">
+<rect width="760" height="482" rx="10" fill="#1c2026" stroke="#2f353d"/>
+<text x="16" y="26" font-size="16" font-weight="600" fill="#e8edf2">Scorecard: the grabbag ladder and its zero-error companion (sealed tests)</text>
+<rect x="16" y="44" width="86" height="24" rx="12" fill="#12301c"/>
+<text x="59" y="61" font-size="12" font-weight="700" fill="#39ff14" text-anchor="middle">HOLD</text>
+<text x="116" y="61" font-size="13" fill="#e8edf2">TD2C: two-ball feedback ceilings, two seats</text>
+<rect x="16" y="78" width="86" height="24" rx="12" fill="#12301c"/>
+<text x="59" y="95" font-size="12" font-weight="700" fill="#39ff14" text-anchor="middle">HOLD</text>
+<text x="116" y="95" font-size="13" fill="#e8edf2">GL1: two-ball feedback floor</text>
+<rect x="16" y="112" width="86" height="24" rx="12" fill="#12301c"/>
+<text x="59" y="129" font-size="12" font-weight="700" fill="#39ff14" text-anchor="middle">HOLD</text>
+<text x="116" y="129" font-size="13" fill="#e8edf2">GL2: no feedback, C_3 &lt; C_2 and C_4 &lt; C_3</text>
+<rect x="16" y="146" width="86" height="24" rx="12" fill="#12301c"/>
+<text x="59" y="163" font-size="12" font-weight="700" fill="#39ff14" text-anchor="middle">HOLD</text>
+<text x="116" y="163" font-size="13" fill="#e8edf2">GL3A: feedback brackets, M = 1..5</text>
+<rect x="16" y="180" width="86" height="24" rx="12" fill="#12301c"/>
+<text x="59" y="197" font-size="12" font-weight="700" fill="#39ff14" text-anchor="middle">HOLD</text>
+<text x="116" y="197" font-size="13" fill="#e8edf2">GL3B: no-feedback brackets, K = 2 and 3</text>
+<rect x="16" y="214" width="86" height="24" rx="12" fill="#3a1a1a"/>
+<text x="59" y="231" font-size="12" font-weight="700" fill="#ff6b6b" text-anchor="middle">FAILED</text>
+<text x="116" y="231" font-size="13" fill="#e8edf2">GL4: feedback M = 4..7, no feedback M = 4..9  [PLAN H, PIN H, FIT H, PC_FB_M1 H, PC_NF_M1 H, N4 H, X_FB_FLOO</text>
+<rect x="16" y="248" width="86" height="24" rx="12" fill="#12301c"/>
+<text x="59" y="265" font-size="12" font-weight="700" fill="#39ff14" text-anchor="middle">HOLD</text>
+<text x="116" y="265" font-size="13" fill="#e8edf2">GL4B: feedback floors M = 5..7  [PIN H, PRED H, C1 H, C2 H, C3 H,</text>
+<rect x="16" y="282" width="86" height="24" rx="12" fill="#3a1a1a"/>
+<text x="59" y="299" font-size="12" font-weight="700" fill="#ff6b6b" text-anchor="middle">FAILED</text>
+<text x="116" y="299" font-size="13" fill="#e8edf2">GL5: M = 8, 9 brackets and convexity  [PIN H, SRC H, C2 H, C3 H, C4a H,</text>
+<rect x="16" y="316" width="86" height="24" rx="12" fill="#12301c"/>
+<text x="59" y="333" font-size="12" font-weight="700" fill="#39ff14" text-anchor="middle">HOLD</text>
+<text x="116" y="333" font-size="13" fill="#e8edf2">GL5B: M = 8 feedback floor, step 8 to 9  [PIN H, C3 H, C4 H, RC8T H, STEP_fb_8to9 H, ST</text>
+<rect x="16" y="350" width="86" height="24" rx="12" fill="#3a1a1a"/>
+<text x="59" y="367" font-size="12" font-weight="700" fill="#ff6b6b" text-anchor="middle">FAILED</text>
+<text x="116" y="367" font-size="13" fill="#e8edf2">SC1: feedback floors M = 7 and 9  [PIN H, C6 H, P1_M7 H, P1_M9 F, P2_M7 H, P2_M9 H, V9 H, B7 H, </text>
+<rect x="16" y="384" width="86" height="24" rx="12" fill="#3a1a1a"/>
+<text x="59" y="401" font-size="12" font-weight="700" fill="#ff6b6b" text-anchor="middle">FAILED</text>
+<text x="116" y="401" font-size="13" fill="#e8edf2">SC2: finer M = 9 feedback floor  [PIN H, FC_PLATFORM H, C9B H, C8 H, C10 H, SAB H, </text>
+<rect x="16" y="418" width="86" height="24" rx="12" fill="#3a1a1a"/>
+<text x="59" y="435" font-size="12" font-weight="700" fill="#ff6b6b" text-anchor="middle">FAILED</text>
+<text x="116" y="435" font-size="13" fill="#e8edf2">ZE4: zero-error counts at M = 4, T = 19..24  [control H, P19 H, P20 H, P21 F, NULL-33 H, NULL-2</text>
+<rect x="16" y="452" width="86" height="24" rx="12" fill="#12301c"/>
+<text x="59" y="469" font-size="12" font-weight="700" fill="#39ff14" text-anchor="middle">HOLD</text>
+<text x="116" y="469" font-size="13" fill="#e8edf2">ZE5: zero-error counts at M = 4, T = 21..24, new solver  [CONTROL H, P21 H, P22 H, P23 H, P24 H, NULL-33 H, NULL-24 H]</text>
+</svg>

@@ -1,0 +1,10 @@
+floor_cert: M=9 K=2 input=M9.txt (sha256 085036d0fb30ec8e) N=22
+  published kernel sha256 a7a0ae2477ec8807, trapcommon 0146463961db72fa
+  hidden states 960; pi unique (rank n-1 checked), exact; amin 6.2000e-05; nb 15
+  E_pi H(W) enclosure [0.678655963648625 +/- 7.05e-17]
+  L_comp (exact combination of float entropies, minus EH_up) ~ 0.169810779378890
+  rigorous kernel error bound E <= 6.231e-13 (rounded UP)
+  CERTIFIED L_N >= 0.16981077937826 (rounded DOWN)
+  time 180.1s
+VERDICT: PASS
+memcap: exit 0, peak 2.93 GB of 8.00 GB cap

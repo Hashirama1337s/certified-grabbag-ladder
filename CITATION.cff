@@ -1,0 +1,29 @@
+cff-version: 1.2.0
+message: "If you use these results, data or tools, please cite them as below. Text, data and figures: CC BY 4.0. Code (code/, tools/, figures/make_figures.py): MIT."
+title: "The grabbag ladder: certified capacities of the many-ball trapdoor channel, and its zero-error feedback capacity"
+authors:
+  - name: "Moki & Julio"
+version: "1.0"
+date-released: "2026-12-20"
+license: CC-BY-4.0
+repository-code: "https://github.com/Hashirama1337s/certified-grabbag-ladder"
+keywords:
+  - trapdoor channel
+  - grabbag channel
+  - permuting channel
+  - channels with memory
+  - feedback capacity
+  - zero-error capacity
+  - finite-state channels
+  - certified bounds
+  - interval arithmetic
+  - Q-graph
+  - Lean 4
+  - pre-registered tests
+abstract: >-
+  For the grabbag channel (the M-ball trapdoor channel) with two colours and worst initial state, certified floors and
+  ceilings on the capacity with and without feedback for M = 1..9 show that the capacity strictly falls from each bag size to the next;
+  feedback strictly helps at every M = 1..9. The capacity is proved nonincreasing in M for every M and number of colours
+  (Pocket Lemma). The zero-error feedback capacity of the M-ball permuting jammer channel equals log2 lambda_M, the
+  organizer rate of Ahlswede, Ye and Zhang (1990), so feedback strictly raises zero-error capacity for every M; and
+  C_J(2,1) >= 4/11 disproves the value 1/3 guessed by Ahlswede and Kaspi (1987).

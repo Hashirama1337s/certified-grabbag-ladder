@@ -1,0 +1,242 @@
+{
+ "items": {
+  "PIN": {
+   "ok": true,
+   "mismatched": []
+  },
+  "C1": {
+   "ok": true,
+   "verdict": "VALID",
+   "certified_upper": "0.694241913632",
+   "predicted": "0.694241913632",
+   "engines": [
+    "0.694241913631253",
+    "0.694241913631253"
+   ]
+  },
+  "C2": {
+   "ok": true,
+   "verdict": "VALID",
+   "certified_upper": "0.542481386712",
+   "predicted": "0.542481386712",
+   "engines": [
+    "0.542481386711927",
+    "0.542481386711927"
+   ]
+  },
+  "C3": {
+   "ok": true,
+   "verdict": "VALID",
+   "certified_upper": "0.450586845460",
+   "predicted": "0.450586845460",
+   "engines": [
+    "0.450586845459626",
+    "0.450586845459626"
+   ]
+  },
+  "C4": {
+   "ok": true,
+   "verdict": "VALID",
+   "certified_upper": "0.389115410535",
+   "predicted": "0.389115410535",
+   "engines": [
+    "0.389115410534300",
+    "0.389115410534300"
+   ]
+  },
+  "C5": {
+   "ok": true,
+   "verdict": "VALID",
+   "certified_upper": "0.344137028314",
+   "predicted": "0.344137028314",
+   "engines": [
+    "0.344137028313420",
+    "0.344137028313420"
+   ]
+  },
+  "F1:floor_M1_gl1.json": {
+   "ok": true,
+   "got": "0.694241912910",
+   "predicted": "0.694241912910"
+  },
+  "F1": {
+   "ok": true,
+   "floor": "0.694241912910"
+  },
+  "F2:floor_M2_gl1.json": {
+   "ok": true,
+   "got": "0.542452403149",
+   "predicted": "0.542452403149"
+  },
+  "F2:floor_M2_seatB.json": {
+   "ok": true,
+   "got": "0.542469330153",
+   "predicted": "0.542469330153"
+  },
+  "F2": {
+   "ok": true,
+   "floor": "0.542469330153"
+  },
+  "F3:floor_M3_R100.json": {
+   "ok": true,
+   "got": "0.450084610960",
+   "predicted": "0.450084610960"
+  },
+  "F3": {
+   "ok": true,
+   "floor": "0.450084610960"
+  },
+  "F4:floor_M4_R32.json": {
+   "ok": true,
+   "got": "0.384976321823",
+   "predicted": "0.384976321823"
+  },
+  "F4": {
+   "ok": true,
+   "floor": "0.384976321823"
+  },
+  "F5:floor_M5_R24.json": {
+   "ok": true,
+   "got": "0.335408556844",
+   "predicted": "0.335408556844"
+  },
+  "F5": {
+   "ok": true,
+   "floor": "0.335408556844"
+  },
+  "PC": {
+   "ok": true,
+   "L1": "0.694241912910",
+   "U1": "0.694241913632"
+  },
+  "W1": {
+   "ok": true,
+   "against": "floor_M1_gl1.json",
+   "width_upper": "0.000000001",
+   "bar": "1e-8"
+  },
+  "W2": {
+   "ok": true,
+   "against": "floor_M2_gl1.json",
+   "width_upper": "0.000028984",
+   "bar": "3.0e-5"
+  },
+  "W3": {
+   "ok": true,
+   "against": "floor_M3_R100.json",
+   "width_upper": "0.000502235",
+   "bar": "6e-4"
+  },
+  "W4": {
+   "ok": true,
+   "against": "floor_M4_R32.json",
+   "width_upper": "0.004139089",
+   "bar": "4.2e-3"
+  },
+  "W5": {
+   "ok": true,
+   "against": "floor_M5_R24.json",
+   "width_upper": "0.008728472",
+   "bar": "8.8e-3"
+  },
+  "W2-seatB": {
+   "ok": true,
+   "against": "floor_M2_seatB.json",
+   "width_upper": "0.000012057",
+   "bar": "2e-5",
+   "note": "pre-stated 2e-5 target; seat-B floor refereed (REFEREE-SEATB-GL1), produced by cert5.py"
+  },
+  "ORDER": {
+   "ok": true,
+   "note": "U_{M+1} < L_M for M = 1..4"
+  },
+  "N1_M2": {
+   "ok": true,
+   "rho_minus_1e-12": true,
+   "h_at_argmax_minus_1e-11": true,
+   "Q_at_argmax_plus_2^-20": true,
+   "Q_at_argmax_minus_2^-20": true,
+   "Q_zero": true,
+   "graph_out_of_range": true,
+   "read_as_M_plus_1": true,
+   "float_h": true,
+   "missing_field": true,
+   "rho_plus_1e-6_valid": true
+  },
+  "N1_M3": {
+   "ok": true,
+   "rho_minus_1e-12": true,
+   "h_at_argmax_minus_1e-11": true,
+   "Q_at_argmax_plus_2^-20": true,
+   "Q_at_argmax_minus_2^-20": true,
+   "Q_zero": true,
+   "graph_out_of_range": true,
+   "read_as_M_plus_1": true,
+   "float_h": true,
+   "missing_field": true,
+   "rho_plus_1e-6_valid": true
+  },
+  "N2_third_M1.txt": {
+   "ok": true,
+   "head": "VALID | all 28 inequalities hold; min lower margin [7.6265e-13 +/- 8.65e-19] at (s,c,x)=(0, 3, 0)\nrh"
+  },
+  "N2_third_M2.txt": {
+   "ok": true,
+   "head": "VALID | all 69186 inequalities hold; min lower margin [8.9197e-14 +/- 3.95e-19] at (s,c,x)=(2, 8509,"
+  },
+  "N2_third_M3.txt": {
+   "ok": true,
+   "head": "VALID | all 52312 inequalities hold; min lower margin [3.9653e-13 +/- 3.78e-18] at (s,c,x)=(3, 4407,"
+  },
+  "N2_third_M4.txt": {
+   "ok": true,
+   "head": "VALID | all 100470 inequalities hold; min lower margin [7.2090e-13 +/- 3.50e-18] at (s,c,x)=(0, 8544"
+  },
+  "N2_third_M5.txt": {
+   "ok": true,
+   "head": "VALID | all 49152 inequalities hold; min lower margin [6.0194e-13 +/- 1.52e-18] at (s,c,x)=(1, 1283,"
+  },
+  "N3_rebuilt_M1.json": {
+   "ok": true,
+   "verdict": "VALID",
+   "rho": "0.694241913632",
+   "bar": "0.694241914",
+   "note": "rebuilt ceiling must be valid, at most the bar, and >= the certified floor L_M"
+  },
+  "N3_rebuilt_M2.json": {
+   "ok": true,
+   "verdict": "VALID",
+   "rho": "0.542529453119",
+   "bar": "0.5425300",
+   "note": "rebuilt ceiling must be valid, at most the bar, and >= the certified floor L_M"
+  },
+  "N4_M3": {
+   "ok": true,
+   "exact_pi": [
+    "0.071077550764056",
+    "0.071077550764057"
+   ],
+   "closed_form": "0.0710775507640563",
+   "poisson_floor": "0.048794940695"
+  },
+  "N4_M4": {
+   "ok": true,
+   "exact_pi": [
+    "0.041823247627537",
+    "0.041823247627538"
+   ],
+   "closed_form": "0.0418232476275378",
+   "poisson_floor": "0.029049405545"
+  },
+  "N4_M5": {
+   "ok": true,
+   "exact_pi": [
+    "0.026975563672318",
+    "0.026975563672319"
+   ],
+   "closed_form": "0.0269755636723182",
+   "poisson_floor": "0.020720839623"
+  }
+ },
+ "verdict": "HOLD"
+}

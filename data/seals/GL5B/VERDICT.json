@@ -1,0 +1,48 @@
+{
+ "verdict": "HOLD",
+ "failures": [],
+ "items": {
+  "PIN": {
+   "pass": true,
+   "info": {
+    "mismatch": []
+   }
+  },
+  "C3": {
+   "pass": true,
+   "info": {
+    "certified_lower": "0.219360937770"
+   }
+  },
+  "C4": {
+   "pass": true,
+   "info": {
+    "verdict": "REJECT",
+    "reason": "closure fails: [5, 0, 5, 1, 5, 1, 0, 3, 0] from [3, 0, 3, 1, 6, 0, 7, 0, 0]"
+   }
+  },
+  "RC8T": {
+   "pass": true,
+   "info": {
+    "role": "CERTIFICATION (value seen)",
+    "certified_lower": "0.245060990681",
+    "points": 942206
+   }
+  },
+  "STEP_fb_8to9": {
+   "pass": true,
+   "info": {
+    "L8": "245060990681/1000000000000",
+    "U9": "0.243461463557",
+    "margin_floor12": "0.001599527124"
+   }
+  },
+  "STEP_NULL": {
+   "pass": true,
+   "info": {
+    "null_equal_accepted": false,
+    "null_below_accepted": false
+   }
+  }
+ }
+}

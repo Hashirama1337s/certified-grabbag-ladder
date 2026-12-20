@@ -1,0 +1,116 @@
+{
+ "bar": "BAR-GL2",
+ "verdict": "HOLD",
+ "items": [
+  {
+   "id": "K0 constants",
+   "pass": true,
+   "detail": "L2-U3 >= 0.042153, L3-U4 >= 0.022785 (>= 0.01 exact); zero-error 1/3 < U3, 0.25 < U4; null claims = stated -/+ planned step"
+  },
+  {
+   "id": "WS worst-state transfer",
+   "pass": true,
+   "detail": "F2: |H| = 6 (B), 6 (ref), want 6; sum pi = 1; penalty log2 6 <= 2.58496250; n0 = 358; F3: |H| = 8 (B), 8 (ref), want 8; sum pi = 1; penalty log2 8 <= 3.00000000; n0 = 790"
+  },
+  {
+   "id": "X C3 ceiling M=3 k=2 <= 0.371563749856 both checkers",
+   "pass": true,
+   "detail": "A: rho_up<= 0.371563749856 [0.371563749855404] argmax (2, '11', 0) accepted=True; ref: 0.371563749855404 argmax (2, '11', 0); claim 0.371563749856"
+  },
+  {
+   "id": "X C4 ceiling M=4 k=3 <= 0.309695905236 both checkers",
+   "pass": true,
+   "detail": "A: rho_up<= 0.309695905236 [0.309695905235462] argmax (0, '001', 1) accepted=True; ref: 0.309695905235462 argmax (0, '001', 1); claim 0.309695905236"
+  },
+  {
+   "id": "X C2 floor M=2 N=8 >= 0.4137170125 both checkers",
+   "pass": true,
+   "detail": "B: L_N >= 0.413717012566 [0.413717012566314] accepted=True; ref: 0.413717012566; claim 0.4137170125"
+  },
+  {
+   "id": "X C3 floor M=3 N=10 >= 0.332480967845 both checkers",
+   "pass": true,
+   "detail": "B: L_N >= 0.332480967845 [0.332480967845802] accepted=True; ref: 0.332480967845; claim 0.332480967845"
+  },
+  {
+   "id": "SEP rung 2 (C3 < C2) margin >= 0.01",
+   "pass": true,
+   "detail": "(A,B): 0.413717012566 - 0.371563749856 >= 0.042153; (ref,ref): 0.413717012566 - 0.371563749855404 >= 0.042153; need >= 0.01"
+  },
+  {
+   "id": "SEP rung 3 (C4 < C3) margin >= 0.01",
+   "pass": true,
+   "detail": "(A,B): 0.332480967845 - 0.309695905236 >= 0.022785; (ref,ref): 0.332480967845 - 0.309695905235462 >= 0.022785; need >= 0.01"
+  },
+  {
+   "id": "PC1 published M=1 certificates",
+   "pass": true,
+   "detail": "15 dp (+ argmax for A) equal to the published / lab verifier: k3:ok k4:ok k7:ok k8:ok k11:ok k13:ok k15sm:ok k15cont:ok"
+  },
+  {
+   "id": "PC2 log2(3/2) at M=1 k=1",
+   "pass": true,
+   "detail": "A 0.584963188652308, ref 0.584963188652308; log2(1.5) = 0.584962500721156; window [log2(1.5), +1e-6]"
+  },
+  {
+   "id": "PC3 sealed LB1 floor via Instrument B",
+   "pass": true,
+   "detail": "B on lead/theta_k4.txt N=14: [15 dp: 0.574129234755855] vs sealed 0.574129234755855; |H| = 32"
+  },
+  {
+   "id": "PC4 ceiling >= floor consistency",
+   "pass": true,
+   "detail": "ceiling(M=2) A 0.440224755859549 ref 0.440224755859549 >= floor(M=2) 0.413717012566; ceiling(M=3) ref 0.371563749855404 >= floor(M=3) 0.332480967845"
+  },
+  {
+   "id": "N1 M3 rho - 1e-12 REJECTED",
+   "pass": true,
+   "detail": "A rejected=True; ref 0.371563749855404 > 0.371563749855: True"
+  },
+  {
+   "id": "N1 M4 rho - 1e-12 REJECTED",
+   "pass": true,
+   "detail": "A rejected=True; ref 0.309695905235462 > 0.309695905235: True"
+  },
+  {
+   "id": "N2 M3 perturbed T REJECTED both",
+   "pass": true,
+   "detail": "null built=True; A rejected=True (0.672802425993682); ref 0.672802425993682 > 0.371563749856: True"
+  },
+  {
+   "id": "N2 M4 perturbed T REJECTED both",
+   "pass": true,
+   "detail": "null built=True; A rejected=True (0.56642669238227); ref 0.56642669238227 > 0.309695905236: True"
+  },
+  {
+   "id": "N3 M3 read as M-1 REJECTED both",
+   "pass": true,
+   "detail": "null built=True; A rejected=True (0.581104311497307); ref 0.581104311497307 > 0.371563749856: True"
+  },
+  {
+   "id": "N3 M4 read as M-1 REJECTED both",
+   "pass": true,
+   "detail": "null built=True; A rejected=True (0.435973616559639); ref 0.435973616559639 > 0.309695905236: True"
+  },
+  {
+   "id": "N4 F2 perturbed input REJECTED both",
+   "pass": true,
+   "detail": "input f=0.25: B rejected=True (0.410204585687); ref 0.410204585687 < 0.4137170125: True"
+  },
+  {
+   "id": "N4 F3 perturbed input REJECTED both",
+   "pass": true,
+   "detail": "input f=0.25: B rejected=True (0.317280172995); ref 0.317280172995 < 0.332480967845: True"
+  },
+  {
+   "id": "N5 F2 claim + 1e-10 REJECTED both",
+   "pass": true,
+   "detail": "claim 0.4137170126: B rejected=True; ref 0.413717012566 < 0.4137170126: True"
+  },
+  {
+   "id": "N5 F3 claim + 1e-10 REJECTED both",
+   "pass": true,
+   "detail": "claim 0.332480967945: B rejected=True; ref 0.332480967845 < 0.332480967945: True"
+  }
+ ]
+}

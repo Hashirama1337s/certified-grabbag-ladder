@@ -1,0 +1,9 @@
+CONTROL PASS {'bad': []}
+P21 PASS {'status': 'HOLD', 'N': 54, 'pred': 54}
+P22 PASS {'status': 'HOLD', 'N': 64, 'pred': 64}
+P23 PASS {'status': 'HOLD', 'N': 86, 'pred': 86}
+P24 PASS {'status': 'HOLD', 'N': 107, 'pred': 107}
+NULL-33 PASS {'refuted_at': [24], 'discriminating_T_reached': [24]}
+NULL-24 PASS {'refuted_at': [22], 'discriminating_T_reached': [22]}
+VERDICT HOLD failures: none
+memcap: exit 0, peak 0.01 GB of 1.00 GB cap

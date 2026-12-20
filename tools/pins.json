@@ -1,0 +1,509 @@
+{
+ "note": "Pins of the shipped lab files: sha256 of the lab original (restored bytes for path-patched copies), taken from the lab ledger rows of the sealed tests where the ledger recorded the file. For the xz-compressed floor schemes the pin is the sha256 of the uncompressed scheme (tools/reproduce.py checks it after decompressing).",
+ "pins": [
+  {
+   "path": "code/fb_floor/cert.py",
+   "sha256": "ec57adf720eee0cd54f186e8fc653a95d6a9adb1968db83ea2e2c006d99e5972",
+   "seal": "8c92f1788e",
+   "source": "ledger seal-file row"
+  },
+  {
+   "path": "code/fb_floor/cert5.py",
+   "sha256": "003ea2d3cb86eae5122e210d1ceacc5a01430a42ba1b4362647602c010f60921",
+   "seal": "eece89e8b1",
+   "source": "ledger pin row"
+  },
+  {
+   "path": "code/fb_floor/poisson_iter.py",
+   "sha256": "80769147caf3d9eed5afcc99e36ba4e3145d180e27394b0b91ff7a251d436c0b",
+   "seal": "eece89e8b1",
+   "source": "ledger pin row"
+  },
+  {
+   "path": "code/fb_floor/fastcert.py",
+   "sha256": "eafe3153654dfe9e76b4a821586bb99a242bfd4bc34d9c9fa671ebef661b8fc5",
+   "seal": "80304e4513",
+   "source": "ledger pin row"
+  },
+  {
+   "path": "code/fb_floor/dd.py",
+   "sha256": "ea7b17a7064845290a4ddddcb72e8d18cb9252cdc89ab820a8ef91df832f64dd",
+   "seal": "80304e4513",
+   "source": "ledger pin row"
+  },
+  {
+   "path": "code/fb_floor/fastcert_selftest.py",
+   "sha256": "203ef70c2585ab464ac15c37adb565af5bf4ceb8358729e445cdb1bba097004c",
+   "seal": "80304e4513",
+   "source": "ledger pin row"
+  },
+  {
+   "path": "code/fb_floor/gbcheck.py",
+   "sha256": "17825c8aac83950a26502efb3e2cee63c9aa83f871a113723f398f71a04dd692",
+   "seal": "80304e4513",
+   "source": "ledger pin row"
+  },
+  {
+   "path": "code/fb_floor/null_r1.py",
+   "sha256": "b17737a94c27c3db0d4778eeb10623e62b1ff53c42f59b45f368ec6a29cb4143",
+   "seal": "eece89e8b1",
+   "source": "ledger pin row"
+  },
+  {
+   "path": "code/fb_floor/search/rsdp2.py",
+   "sha256": "aa71dd964b3634eb3af596deafd6e6a930f9d41da303b46ce219abd1e38f88ca",
+   "seal": "2733be48f7",
+   "source": "ledger pin row"
+  },
+  {
+   "path": "code/fb_floor/search/sc1gen.py",
+   "sha256": "7ca0e14b5eee9549305bf74274aa1327c73aa1b4fcd2790bcca09f25357bb6c3",
+   "seal": "2733be48f7",
+   "source": "ledger pin row"
+  },
+  {
+   "path": "code/fb_floor/search/mkseed.py",
+   "sha256": "2dadce852d205f823205e263865f9aa9d64de298eb629f90e8d095b915c6a931",
+   "seal": "2733be48f7",
+   "source": "ledger pin row"
+  },
+  {
+   "path": "code/fb_floor/search/reh.py",
+   "sha256": "a04a5c4ff2d1b09a8f6af29766d78351643ec15604d9a8fa871adfb92a3af683",
+   "seal": "2733be48f7",
+   "source": "ledger pin row"
+  },
+  {
+   "path": "code/fb_floor/search/gbrun.py",
+   "sha256": "dba5b4c7b4b0f686d7394536ec9d8d76ebf6172755af9fe491b19a0a0d84100f",
+   "seal": "2733be48f7",
+   "source": "ledger pin row"
+  },
+  {
+   "path": "code/fb_ceiling/qcert.py",
+   "sha256": "bf07c602e3f7b5322c9eb3307827c20baa722fa07abe0009615660984cfd0128",
+   "seal": "eece89e8b1",
+   "source": "ledger pin row"
+  },
+  {
+   "path": "code/nofb_ceiling/verify_collapsed_gb.py",
+   "sha256": "d616f2fc8e6f06c37fdf7f3958b318d44c7fd4a8d2cdd34a6331c8c15171abc0",
+   "seal": "a4af418dcf",
+   "source": "ledger seal-file row"
+  },
+  {
+   "path": "code/nofb_ceiling/ref_ceil.py",
+   "sha256": "661d22241f0f19bf3ae258d3eaa6885feef7659035b95204d9b135905fa91410",
+   "seal": "a4af418dcf",
+   "source": "ledger seal-file row"
+  },
+  {
+   "path": "code/nofb_floor/floor_cert.py",
+   "sha256": "a15a7a0fa463b95cdcb71492927a1c20301fe96a712b193df846d14103688251",
+   "seal": "af12da87d9",
+   "source": "ledger pin row"
+  },
+  {
+   "path": "code/nofb_floor/floor_exact_K.py",
+   "sha256": "aa1a68fb1f76fa229ff7a7fe596a3df18f5e99d855a98afeeacf40121c766ca0",
+   "seal": "af12da87d9",
+   "source": "ledger pin row"
+  },
+  {
+   "path": "code/nofb_floor/cert_backward2.py",
+   "sha256": "a7a0ae2477ec8807eebdd6e579a65878796b3eee9e64616d1f19fb0058cd87dd",
+   "seal": "1e18a4dca9",
+   "source": "ledger pin row"
+  },
+  {
+   "path": "code/nofb_floor/trapcommon.py",
+   "sha256": "0146463961db72fabbc6758e86129fcc08376b1b1e073fecb6cc7163e1691023",
+   "seal": "0f9368dea6",
+   "source": "ledger pin row"
+  },
+  {
+   "path": "code/zero_error/ze5.c",
+   "sha256": "d4fbabfb4843e9afccdfcc0a56c984db0606e4754e0796c32e21de90ba4027d2",
+   "seal": "e5dd99b578",
+   "source": "ledger pin row"
+  },
+  {
+   "path": "code/zero_error/ze_chip2fast.py",
+   "sha256": "b687cefdcbfc69f643f026a02ab086ba1dc0bc9c187a72ab2124e0c324cdb78a",
+   "seal": "48fd9c2bff",
+   "source": "ledger pin row"
+  },
+  {
+   "path": "code/zero_error/nstar.py",
+   "sha256": "5ce55792f94fea90836127665939beb7c85539a50f96d8d0ffdb115b2d5ce517",
+   "seal": "48fd9c2bff",
+   "source": "ledger pin row"
+  },
+  {
+   "path": "code/lean/NstarRecursion.lean",
+   "sha256": "663e28b9da5a0612f61a63d85de15c79c1931c00acbc0fad884f571915c8cd61",
+   "seal": "15660435f0",
+   "source": "ledger lean row"
+  },
+  {
+   "path": "code/lean/ConcatFekete.lean",
+   "sha256": "a400834842608dda2b1958a9320c6180bcc9611bc83b0aaa99c15e92daac3f20",
+   "seal": "ce3de1f7ab",
+   "source": "ledger lean row"
+  },
+  {
+   "path": "code/lean/ZeroErrorTeeth.lean",
+   "sha256": "13c5acf1806b3b4b016c9e3b197fddd5a24a3154b9162a0eb2067041923439be",
+   "seal": "42c23fc44d",
+   "source": "ledger lean row"
+  },
+  {
+   "path": "code/lean/ClosedFormM4.lean",
+   "sha256": "1f14000db0afffc063801daa266f78e05a77ec8b350673b98edaf17746bc52fa",
+   "seal": "1149863684",
+   "source": "ledger lean row",
+   "redacted": true,
+   "note": "header comment rewritten (comment only: lab locators replaced by package paths); verifiable against the lab ledger only"
+  },
+  {
+   "path": "code/lean/ClosedFormM4Teeth.lean",
+   "sha256": "bb16d910c65e120b02cef480a76e12f9fd8e6a2ff1a14b033f1c22bbc1d35a8c",
+   "seal": "871e7f045e",
+   "source": "ledger lean row",
+   "redacted": true,
+   "note": "header comment rewritten (comment only: lab locators replaced by package paths); verifiable against the lab ledger only"
+  },
+  {
+   "path": "code/lean/pocket/PocketLemma.lean",
+   "sha256": "db8bee7847626793954b7a27a865664c257302c2b68d8d95ec9b232304874891",
+   "seal": "fed61844c0",
+   "source": "ledger lean row"
+  },
+  {
+   "path": "code/lean/pocket/PocketLemmaControl.lean",
+   "sha256": "6089b79dfc0ddc4adb183a409fc6b88afb23d76fed93defbbe275ce139e51e7a",
+   "seal": "3e9a09feba",
+   "source": "ledger lean row"
+  },
+  {
+   "path": "data/fb_floor/M2_seatB.cert5.json",
+   "sha256": "de06a0e03179bb4bfd1fe4662d5408baa315fcf6c1b0bf850f54ac4ed4729de5",
+   "seal": "eece89e8b1",
+   "source": "ledger settle row"
+  },
+  {
+   "path": "data/fb_floor/M3_R100.cert.json",
+   "sha256": "88cb455f0a52a53f784670b52bf732d93f8aa9ca58b1f0fe5512608909099ed9",
+   "seal": "eece89e8b1",
+   "source": "ledger settle row"
+  },
+  {
+   "path": "data/fb_floor/M5_R48.cert.json",
+   "sha256": "975c1229bade46cc03fd618082843f576d290085ae3b4b7e770e82ce2c2ee8c6",
+   "seal": "51dd50b2c2",
+   "source": "ledger settle row"
+  },
+  {
+   "path": "data/zero_error/ze5_verdict.txt",
+   "sha256": "cb8da5d0c3f7f515c9323d84bab56db38f06a1c73b5d9445cb909e4d40fe8d3e",
+   "seal": "e5dd99b578",
+   "source": "ledger settle row"
+  },
+  {
+   "path": "data/zero_error/ze5_VERDICT.json",
+   "sha256": "11a679c36134bd6a85c7501fcbe4b1059f4eec19f81b17c2edeb5467a86bfb19",
+   "seal": "e5dd99b578",
+   "source": "ledger settle row"
+  },
+  {
+   "path": "data/zero_error/ze5_log.txt",
+   "sha256": "51b9227ec2474634730eb7b36efd3a040c2ca406841682252ce8c4a3516a2371",
+   "seal": "e5dd99b578",
+   "source": "ledger settle row"
+  },
+  {
+   "path": "data/zero_error/ze4_verdict.txt",
+   "sha256": "94b308d4d9127e0c1a9f9e55d1044960410c06e440d8dc94f1cb8349070d5e3c",
+   "seal": "48fd9c2bff",
+   "source": "ledger settle row"
+  },
+  {
+   "path": "data/zero_error/ze4_solver.log",
+   "sha256": "d974dc812b2aaf68b5a9e59f4d9d4c1b11184c1d4f3c16f08a12259dc480a999",
+   "seal": "48fd9c2bff",
+   "source": "ledger settle row"
+  },
+  {
+   "path": "data/seals/TD2C/BAR-TD2C.md",
+   "sha256": "9cf24c7250e6757b271d003c0390cb53055e3c55dbe8834edeb9db92319add98",
+   "seal": "54848262bc",
+   "source": "ledger seal-file row"
+  },
+  {
+   "path": "data/seals/TD2C/verdict_td2c.py",
+   "sha256": "a32093dcb022517b99f63c048956a928e5f4c0387bffccf6ec219838c1f148cf",
+   "seal": "54848262bc",
+   "source": "ledger seal-file row"
+  },
+  {
+   "path": "data/seals/TD2C/VERDICT.json",
+   "sha256": "af9e621039694fbf0339e1c45f53b811eac6e2666feda7fec4fd326f74e11700",
+   "seal": "54848262bc",
+   "source": "ledger settle row"
+  },
+  {
+   "path": "data/seals/GL1/BAR-GL1.md",
+   "sha256": "4ae55f010f94cadbaf0d401238fbf014e342a80412f3530a4221af5b99b430c7",
+   "seal": "8c92f1788e",
+   "source": "ledger seal-file row"
+  },
+  {
+   "path": "data/seals/GL1/verdict_gl1.py",
+   "sha256": "565e855ff5240041aed150964001b64b3a8b2905d365f5395a7bfb8304695410",
+   "seal": "8c92f1788e",
+   "source": "ledger seal-file row"
+  },
+  {
+   "path": "data/seals/GL2/BAR-GL2.md",
+   "sha256": "2f5c9f6d90209e078a3b1c6718fd6f726533334bc25b5ab80832aac42ef2dcec",
+   "seal": "a4af418dcf",
+   "source": "ledger seal-file row",
+   "redacted": true,
+   "note": "home-folder path or owner name removed; verifiable against the lab ledger only"
+  },
+  {
+   "path": "data/seals/GL2/PROOF-GL2.md",
+   "sha256": "4026c56ab101f1ba3296195253b1d39c6b77fced631b51cf4cfcbf85911b3208",
+   "seal": "a4af418dcf",
+   "source": "ledger seal-file row"
+  },
+  {
+   "path": "data/seals/GL2/verdict_gl2.py",
+   "sha256": "1ded43cd1986c3bd0666594779a94f8cd765b84fed18d386a331b3959c7cc3dc",
+   "seal": "a4af418dcf",
+   "source": "ledger seal-file row"
+  },
+  {
+   "path": "data/seals/GL2/VERDICT.json",
+   "sha256": "d999f2c5943f4bc560068d2bad14836de92e78b78a27b550e3501ce0e79a7d24",
+   "seal": "a4af418dcf",
+   "source": "ledger settle row"
+  },
+  {
+   "path": "data/seals/GL3A/BAR-GL3A.md",
+   "sha256": "b67eaf18fd563209a386f32554d81794035b304599d62c172820703b367f04f0",
+   "seal": "eece89e8b1",
+   "source": "ledger seal-file row"
+  },
+  {
+   "path": "data/seals/GL3A/verdict_gl3a.py",
+   "sha256": "627049e4bd31bd9372147eb48434db48c24bbebf5e7b72a019ee472c634e12e4",
+   "seal": "eece89e8b1",
+   "source": "ledger seal-file row"
+  },
+  {
+   "path": "data/seals/GL3A/VERDICT.json",
+   "sha256": "b77912e04b71bbd45ba2dbe1a958e8d63000205db349d53e23a1d33d5f951be0",
+   "seal": "eece89e8b1",
+   "source": "ledger settle row"
+  },
+  {
+   "path": "data/seals/GL3B/BAR-GL3B.md",
+   "sha256": "a6aecc343f2d7688081504328d340feb3b3399e7373d2534eb32276014012545",
+   "seal": "af12da87d9",
+   "source": "ledger seal-file row"
+  },
+  {
+   "path": "data/seals/GL3B/THEOREM-A-K.md",
+   "sha256": "8450a68d2cb665993e3c4fcfe35df77a33355c5211a950a116c004f81f09a57e",
+   "seal": "af12da87d9",
+   "source": "ledger seal-file row"
+  },
+  {
+   "path": "data/seals/GL3B/verdict_gl3b.py",
+   "sha256": "8be22b7ee50eb938fb02dd8111a5718a5089924c0604be9fddd168d20278109d",
+   "seal": "af12da87d9",
+   "source": "ledger seal-file row"
+  },
+  {
+   "path": "data/seals/GL3B/VERDICT.json",
+   "sha256": "3d0dd0d65717f45378d004908e6ca5deb7829546ce58e63a4b9246d1041f0a2c",
+   "seal": "af12da87d9",
+   "source": "ledger settle row"
+  },
+  {
+   "path": "data/seals/GL4/BAR-GL4.md",
+   "sha256": "a1bac3cd6cd3aeb6a7e9ac6cd2189632295860db88546f40897aa5b2cc414012",
+   "seal": "db05975881",
+   "source": "ledger seal-file row"
+  },
+  {
+   "path": "data/seals/GL4/BAR-GL4-amend1.md",
+   "sha256": "69cd7fafd2aa5746dac1f805ff05ba4885472d2961189ff368212caf8a7265e2",
+   "seal": "399b258677",
+   "source": "ledger seal-file row"
+  },
+  {
+   "path": "data/seals/GL4/verdict_gl4.py",
+   "sha256": "d8e007ff3cdc4f119e878fb6a13d96dc856c3439f9c949c4735667599796b70c",
+   "seal": "db05975881",
+   "source": "ledger seal-file row"
+  },
+  {
+   "path": "data/seals/GL4/VERDICT.json",
+   "sha256": "9b02075c55bfc378b371efdb7cfb3bb0e947de2d40d716d1aaadec2afe6ca8db",
+   "seal": "db05975881",
+   "source": "ledger settle row"
+  },
+  {
+   "path": "data/seals/GL4B/BAR-GL4B.md",
+   "sha256": "bac409ec0bf9833df5a047c4c528d2dfac20da2d4ed6713030ff18b57296e9b1",
+   "seal": "51dd50b2c2",
+   "source": "ledger seal-file row"
+  },
+  {
+   "path": "data/seals/GL4B/verdict_gl4b.py",
+   "sha256": "f6574c187ed12d0a323d6c621447715628f6c6efc93f814876eef078647193d9",
+   "seal": "51dd50b2c2",
+   "source": "ledger seal-file row"
+  },
+  {
+   "path": "data/seals/GL4B/VERDICT.json",
+   "sha256": "ccef17540d5af972124fc61872d2bbe54a02c525be06e4e6b1df24d16a36b08c",
+   "seal": "51dd50b2c2",
+   "source": "ledger settle row"
+  },
+  {
+   "path": "data/seals/GL5/BAR-GL5.md",
+   "sha256": "58be068cbf1d5e288f7fe0e39f43d5b6e06b307f075f7aadf5877f63b4f6e697",
+   "seal": "39a67c221a",
+   "source": "ledger seal-file row"
+  },
+  {
+   "path": "data/seals/GL5/verdict_gl5.py",
+   "sha256": "94750686527ea05c5d522320dbb5ed6e73a2cb8227cb08a0a1834bdbe40580f5",
+   "seal": "39a67c221a",
+   "source": "ledger seal-file row"
+  },
+  {
+   "path": "data/seals/GL5/VERDICT.json",
+   "sha256": "399485fec8682b098df8108326669ecc1049842c71abb7ce83a7b67d614edb62",
+   "seal": "39a67c221a",
+   "source": "ledger settle row"
+  },
+  {
+   "path": "data/seals/GL5B/BAR-GL5B.md",
+   "sha256": "4784a1d33ed88b819d087bca90e5c622b6da07cbf1df8604a0ebbd30edea1c7d",
+   "seal": "f4b83a4224",
+   "source": "ledger seal-file row"
+  },
+  {
+   "path": "data/seals/GL5B/verdict_gl5b.py",
+   "sha256": "c4df0af7fbac3e59d0276f6fd2c1e06e25639f9f832a36eaca021f2ae57dd4f6",
+   "seal": "f4b83a4224",
+   "source": "ledger seal-file row"
+  },
+  {
+   "path": "data/seals/GL5B/VERDICT.json",
+   "sha256": "852dc42670c54ba66273e20468135e966e26bdb4c046cf08956ecd14082254e3",
+   "seal": "f4b83a4224",
+   "source": "ledger settle row"
+  },
+  {
+   "path": "data/seals/SC1/BAR-SC1.md",
+   "sha256": "e98bea0560092738057577de7b944df39572493487ffbb80c2dce65af00f1736",
+   "seal": "2733be48f7",
+   "source": "ledger seal-file row"
+  },
+  {
+   "path": "data/seals/SC1/verdict_sc1.py",
+   "sha256": "505e95e6c886edbcbd2d96f662ac01112266a4f30328df9197ee464f357f6e4d",
+   "seal": "2733be48f7",
+   "source": "ledger seal-file row"
+  },
+  {
+   "path": "data/seals/SC1/VERDICT.json",
+   "sha256": "a13eda48be8642f9b4de7474444c2bd14c11a6584be74ce59040d2e52e0a8402",
+   "seal": "2733be48f7",
+   "source": "ledger settle row"
+  },
+  {
+   "path": "data/seals/SC1/verdict.txt",
+   "sha256": "a2af733d16f255d01078a323ad9d5eba5c6315541c00090b523057411ca98183",
+   "seal": "2733be48f7",
+   "source": "ledger settle row"
+  },
+  {
+   "path": "data/seals/SC2/BAR-SC2.md",
+   "sha256": "28c6d3731ab284ab4a29203c1d169bedb43e6dde90f18e6e39bbb47edb8f880a",
+   "seal": "80304e4513",
+   "source": "ledger seal-file row",
+   "redacted": true,
+   "note": "home-folder path or owner name removed; verifiable against the lab ledger only"
+  },
+  {
+   "path": "data/seals/SC2/verdict_sc2.py",
+   "sha256": "8956b57f77679d82ee52caa0a361b49f24677f635aa3afb8e3b6b8147bf19056",
+   "seal": "80304e4513",
+   "source": "ledger seal-file row"
+  },
+  {
+   "path": "data/seals/SC2/run_sc2.sh",
+   "sha256": "4debf69ea944532aeeb05f8c218710816843b191bf0b3ae14a655335d99b89de",
+   "seal": "80304e4513",
+   "source": "ledger seal-file row",
+   "redacted": true,
+   "note": "home-folder path or owner name removed; verifiable against the lab ledger only"
+  },
+  {
+   "path": "data/seals/SC2/VERDICT.json",
+   "sha256": "256423ee29c11d3a4f5c452e1368d8d060be575319fcd833014202dac6772ac4",
+   "seal": "80304e4513",
+   "source": "ledger settle row"
+  },
+  {
+   "path": "data/seals/ZE4/BAR-ZE4.md",
+   "sha256": "5fa7bfed68f95e7dedef6221ed08fda1ef3e89a896182dc86f03a5f59966c5eb",
+   "seal": "48fd9c2bff",
+   "source": "ledger seal-file row"
+  },
+  {
+   "path": "data/seals/ZE4/BAR-ZE4-amend1.md",
+   "sha256": "27c63d13dcca9c526cadb5edf97a7e4f160ee918dfc4081eca70fc87aaedc841",
+   "seal": "5a6dc5edc7",
+   "source": "ledger seal-file row"
+  },
+  {
+   "path": "data/seals/ZE4/verdict_ze4.py",
+   "sha256": "688b5c4698d40e1aae3c7bec61e24e49d2361de60be22b00db1ea5e8c9b0d794",
+   "seal": "48fd9c2bff",
+   "source": "ledger seal-file row"
+  },
+  {
+   "path": "data/seals/ZE5/BAR-ZE5.md",
+   "sha256": "617a35c50cfbfe415382146323eaa18612704ee64183049acf135c23d7d5e295",
+   "seal": "e5dd99b578",
+   "source": "ledger seal-file row"
+  },
+  {
+   "path": "data/seals/ZE5/BAR-ZE5-amend1.md",
+   "sha256": "30ecdcb0f6498f0c660859cbc8028892d0b6c1ae51777c11578f3adc524ba8f4",
+   "seal": "97d851f9bf",
+   "source": "ledger seal-file row"
+  },
+  {
+   "path": "data/seals/ZE5/verdict_ze5.py",
+   "sha256": "38a1ae7083ae85b3d0d33cddfdea64c5db252e3e2d3e325fbd90034cea05ea49",
+   "seal": "e5dd99b578",
+   "source": "ledger seal-file row"
+  },
+  {
+   "path": "referees/REFEREE-GL4.md",
+   "sha256": "5dfc0d9ac8cc59a314263f6f5bcd44abc2118d4702e0f6119bfd7ab81b9f863e",
+   "seal": null,
+   "source": "ledger gate row",
+   "redacted": true,
+   "note": "home-folder path or owner name removed; verifiable against the lab ledger only"
+  }
+ ]
+}

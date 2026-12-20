@@ -1,0 +1,52 @@
+{
+ "overall": "HOLD",
+ "failures": [],
+ "items": {
+  "CONTROL": {
+   "pass": true,
+   "bad": []
+  },
+  "P21": {
+   "pass": true,
+   "status": "HOLD",
+   "N": 54,
+   "pred": 54
+  },
+  "P22": {
+   "pass": true,
+   "status": "HOLD",
+   "N": 64,
+   "pred": 64
+  },
+  "P23": {
+   "pass": true,
+   "status": "HOLD",
+   "N": 86,
+   "pred": 86
+  },
+  "P24": {
+   "pass": true,
+   "status": "HOLD",
+   "N": 107,
+   "pred": 107
+  },
+  "NULL-33": {
+   "pass": true,
+   "refuted_at": [
+    24
+   ],
+   "discriminating_T_reached": [
+    24
+   ]
+  },
+  "NULL-24": {
+   "pass": true,
+   "refuted_at": [
+    22
+   ],
+   "discriminating_T_reached": [
+    22
+   ]
+  }
+ }
+}

@@ -1,0 +1,99 @@
+{
+ "file": "B17.scheme.json",
+ "M": 9,
+ "R": 17,
+ "D": 1073741824,
+ "points": 1349923,
+ "h_present": true,
+ "delta_points_present": [
+  true,
+  true,
+  true,
+  true,
+  true,
+  true,
+  true,
+  true,
+  true,
+  true
+ ],
+ "conventions": {
+  "A": {
+   "closure_failures": 0,
+   "fails": []
+  },
+  "B": {
+   "closure_failures": 0,
+   "fails": []
+  }
+ },
+ "convention": "A",
+ "edges": 19660463,
+ "reachable_from_all_deltas": 1349923,
+ "reachable_from_delta0": 1349923,
+ "t_chain_s": 33.7,
+ "values": {
+  "all_points": {
+   "lower_bound_12": "0.224101184983",
+   "argmin_upper_12": "0.224101184984",
+   "argmin_index": 402031,
+   "argmin_point": [
+    2,
+    1,
+    2,
+    1,
+    4,
+    0,
+    2,
+    0,
+    3,
+    2
+   ],
+   "argmin_ball": "[0.2241011849835368378646610480802609897651596426 +/- 4.60e-47]",
+   "float_min": 0.22410118498353684,
+   "float_second": 0.22410118498353693
+  },
+  "reach_all_deltas": {
+   "lower_bound_12": "0.224101184983",
+   "argmin_upper_12": "0.224101184984",
+   "argmin_index": 402031,
+   "argmin_point": [
+    2,
+    1,
+    2,
+    1,
+    4,
+    0,
+    2,
+    0,
+    3,
+    2
+   ],
+   "argmin_ball": "[0.2241011849835368378646610480802609897651596426 +/- 4.60e-47]",
+   "float_min": 0.22410118498353684,
+   "float_second": 0.22410118498353693
+  },
+  "reach_delta0": {
+   "lower_bound_12": "0.224101184983",
+   "argmin_upper_12": "0.224101184984",
+   "argmin_index": 402031,
+   "argmin_point": [
+    2,
+    1,
+    2,
+    1,
+    4,
+    0,
+    2,
+    0,
+    3,
+    2
+   ],
+   "argmin_ball": "[0.2241011849835368378646610480802609897651596426 +/- 4.60e-47]",
+   "float_min": 0.22410118498353684,
+   "float_second": 0.22410118498353693
+  }
+ },
+ "verdict": "VALID",
+ "runtime_s": 52.8
+}

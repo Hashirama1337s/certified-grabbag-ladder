@@ -1,0 +1,91 @@
+{
+ "bar": "BAR-TD2C",
+ "verdict": "HOLD",
+ "items": [
+  {
+   "id": "K0 constants",
+   "pass": true,
+   "detail": "floor <= sealed endpoint, 0.572 < floor, PHI < log2 phi = 0.69424191363061, null1 = stated - 1e-12"
+  },
+  {
+   "id": "C0 adapters",
+   "pass": true,
+   "detail": "32 adapter steps, failed: []"
+  },
+  {
+   "id": "X A_M2_k2 VALID both checkers at stated, 0.57493196741, 0.572",
+   "pass": true,
+   "detail": "a_A_M2_k2_stated: ACCEPTED rc=0; b_A_M2_k2_stated: VALID; a_A_M2_k2_floor: ACCEPTED rc=0; b_A_M2_k2_floor: VALID; a_A_M2_k2_572: ACCEPTED rc=0; b_A_M2_k2_572: VALID"
+  },
+  {
+   "id": "X A_M2_k8 VALID both checkers at stated, 0.57493196741, 0.572",
+   "pass": true,
+   "detail": "a_A_M2_k8_stated: ACCEPTED rc=0; b_A_M2_k8_stated: VALID; a_A_M2_k8_floor: ACCEPTED rc=0; b_A_M2_k8_floor: VALID; a_A_M2_k8_572: ACCEPTED rc=0; b_A_M2_k8_572: VALID"
+  },
+  {
+   "id": "X B_M2_k12 VALID both checkers at stated, 0.57493196741, 0.572",
+   "pass": true,
+   "detail": "a_B_M2_k12_stated: ACCEPTED rc=0; b_B_M2_k12_stated: VALID; a_B_M2_k12_floor: ACCEPTED rc=0; b_B_M2_k12_floor: VALID; a_B_M2_k12_572: ACCEPTED rc=0; b_B_M2_k12_572: VALID"
+  },
+  {
+   "id": "X A_M2_k1 VALID both checkers at stated, 0.57493196741",
+   "pass": true,
+   "detail": "a_A_M2_k1_stated: ACCEPTED rc=0; b_A_M2_k1_stated: VALID; a_A_M2_k1_floor: ACCEPTED rc=0; b_A_M2_k1_floor: VALID"
+  },
+  {
+   "id": "PC A_M1_k8 >= log2 phi both checkers",
+   "pass": true,
+   "detail": "a_A_M1_k8_stated: ACCEPTED rc=0; a_A_M1_k8_phi: REJECTED rc=1; b_A_M1_k8_stated: VALID; b_A_M1_k8_phi: REJECTED; A U_up >= log2 phi (down): True"
+  },
+  {
+   "id": "PC B_M1_k12 >= log2 phi both checkers",
+   "pass": true,
+   "detail": "a_B_M1_k12_stated: ACCEPTED rc=0; a_B_M1_k12_phi: REJECTED rc=1; b_B_M1_k12_stated: VALID; b_B_M1_k12_phi: REJECTED; A U_up >= log2 phi (down): True"
+  },
+  {
+   "id": "N1 A_M2_k2 rho - 1e-12 REJECTED both checkers",
+   "pass": true,
+   "detail": "a_A_M2_k2_n1: REJECTED rc=1; b_A_M2_k2_n1: REJECTED"
+  },
+  {
+   "id": "N1 A_M2_k8 rho - 1e-12 REJECTED both checkers",
+   "pass": true,
+   "detail": "a_A_M2_k8_n1: REJECTED rc=1; b_A_M2_k8_n1: REJECTED"
+  },
+  {
+   "id": "N1 B_M2_k12 rho - 1e-12 REJECTED both checkers",
+   "pass": true,
+   "detail": "a_B_M2_k12_n1: REJECTED rc=1; b_B_M2_k12_n1: REJECTED"
+  },
+  {
+   "id": "N2 A_M2_k2 perturbed Q REJECTED both checkers",
+   "pass": true,
+   "detail": "a_A_M2_k2_n2: REJECTED rc=1; b_A_M2_k2_n2: REJECTED"
+  },
+  {
+   "id": "N2 A_M2_k8 perturbed Q REJECTED both checkers",
+   "pass": true,
+   "detail": "a_A_M2_k8_n2: REJECTED rc=1; b_A_M2_k8_n2: REJECTED"
+  },
+  {
+   "id": "N2 B_M2_k12 perturbed Q REJECTED both checkers",
+   "pass": true,
+   "detail": "a_B_M2_k12_n2: REJECTED rc=1; b_B_M2_k12_n2: REJECTED"
+  },
+  {
+   "id": "N3 A_M2_k2 M2 read as M1 REJECTED both checkers",
+   "pass": true,
+   "detail": "a_A_M2_k2_n3: REJECTED rc=1; b_A_M2_k2_n3: REJECTED"
+  },
+  {
+   "id": "N3 A_M2_k8 M2 read as M1 REJECTED both checkers",
+   "pass": true,
+   "detail": "a_A_M2_k8_n3: REJECTED rc=1; b_A_M2_k8_n3: REJECTED"
+  },
+  {
+   "id": "N3 B_M2_k12 M2 read as M1 REJECTED both checkers",
+   "pass": true,
+   "detail": "a_B_M2_k12_n3: REJECTED rc=1; b_B_M2_k12_n3: REJECTED"
+  }
+ ]
+}

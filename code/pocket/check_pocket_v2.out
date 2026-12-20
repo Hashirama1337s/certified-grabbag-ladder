@@ -1,0 +1,6 @@
+A law equality (composite vs (M+1)-bag, J=3, feedback): 240 cases
+B derandomised codes C_u (law + error identity): 14 cases
+NEG detected: {'coin': 14, 'state': 14, 'raw': 14} of 14 each
+C timing-only identity (Y' from Y, U, h_n): 20000 paths
+ALL PASS
+memcap: exit 0, peak 0.01 GB of 4.00 GB cap

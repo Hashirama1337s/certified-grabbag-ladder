@@ -1,0 +1,11 @@
+floor_cert: M=3 K=2 input=M3_a861b.txt (sha256 e4195552bcff7a3c) N=22
+  published kernel sha256 a7a0ae2477ec8807, trapcommon 0146463961db72fa
+  hidden states 384; pi unique (rank n-1 checked), exact; amin 9.9500e-05; nb 15
+  E_pi H(W) enclosure [0.526295338169719 +/- 4.46e-16]
+  L_comp (exact combination of float entropies, minus EH_up) ~ 0.345541003226963
+  rigorous kernel error bound E <= 6.231e-13 (rounded UP)
+  CERTIFIED L_N >= 0.34554100322634 (rounded DOWN)
+  claim L = 0.345541003226: ACCEPTED
+  time 92.9s
+VERDICT: PASS
+memcap: exit 0, peak 1.42 GB of 6.00 GB cap

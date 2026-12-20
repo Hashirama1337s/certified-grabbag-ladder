@@ -1,0 +1,49 @@
+{
+ "note": "sha256 of each floor scheme before xz compression (the lab file the certificate was run on). tools/reproduce.py decompresses and checks these before certifying.",
+ "schemes": [
+  {
+   "file": "M1_R16000.scheme.json.xz",
+   "sha256_uncompressed": "657239b455a6c4a5e913cc777ec8b804b98e8cf80dd62982f59367ead93218b6"
+  },
+  {
+   "file": "M2_R240.scheme.json.xz",
+   "sha256_uncompressed": "1a965a7cc2af91bbd4ab0b1a4f2af82650d081586c332063939b3ae82df19f5e"
+  },
+  {
+   "file": "M2_seatB_e7_q1536.json.xz",
+   "sha256_uncompressed": "4b80a0d9441b5e0d8ea3340837bd161cbdc6b8659bf8625847162d70b6bec5ff"
+  },
+  {
+   "file": "M3_R100.scheme.json.xz",
+   "sha256_uncompressed": "ac329207325f057f15c7510bf98b63dd80cf99d7946a8fe4efb23fc044fa0d38"
+  },
+  {
+   "file": "M4_R130.scheme.json.xz",
+   "sha256_uncompressed": "299f8fe6286dbf02014fe67652070e980604b3f7b0e772a94c4d3731db3218da"
+  },
+  {
+   "file": "M5_R48.scheme.json.xz",
+   "sha256_uncompressed": "89c9a2907dfbe60cafcaaf7a9d58191ff6938a7bf08dfc1a17dafab44cb5a3df"
+  },
+  {
+   "file": "M6_R32.scheme.json.xz",
+   "sha256_uncompressed": "be8b492782c079aa8fc95ecbb028fc640d8e92f22d65950293a39e146f22de76"
+  },
+  {
+   "file": "M7_R22B.scheme.json.xz",
+   "sha256_uncompressed": "d280d297bf3f3a595b86cf397c16c2f9211e5db92b12790fcad3b62d360fa40a"
+  },
+  {
+   "file": "M8_R20_it4.scheme.json.xz",
+   "sha256_uncompressed": "7911bd5caaa86b38ecbbd5ccb5bbc3725655ef4a38e877a5a21f7447803dcdec"
+  },
+  {
+   "file": "M9_R14B.scheme.json.xz",
+   "sha256_uncompressed": "26d07548c5ad4eceec3590c39ac3c598869637b20c8945f96b3c86dfe08c61d5"
+  },
+  {
+   "file": "M9_SC2_B17.scheme.json.xz",
+   "sha256_uncompressed": "654f03cff999b1ad3093175eadbac7cbb85647da9bcb3cf6806af30bd2096ea4"
+  }
+ ]
+}

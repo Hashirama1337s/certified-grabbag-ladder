@@ -1,0 +1,12 @@
+lean: <lab>/zeroerror/lean/zeroerrorteeth.lean  sha256 13c5acf1806b3b4b  4 theorem(s): ZeroErrorTeeth.fixF_pow_noM, ZeroErrorTeeth.table_M4_wrong, ZeroErrorTeeth.mem_reach, ZeroErrorTeeth.ze_wrong
+  BAD  ZeroErrorTeeth.fixF_pow_noM  axioms: propext, sorryAx, Classical.choice, Quot.sound
+  BAD  ZeroErrorTeeth.table_M4_wrong  axioms: propext, sorryAx
+  ok   ZeroErrorTeeth.mem_reach  axioms: propext, Classical.choice, Quot.sound
+  BAD  ZeroErrorTeeth.ze_wrong  axioms: propext, sorryAx, Classical.choice, Quot.sound
+FAIL  lean 42c23fc44d  20 s  log <labdata>/lean/2026-12-20t105953_13c5acf1.log
+  - lean exit code 1
+  - 3 error message(s); first: <LABDATA-WIN>\lean\check_13c5acf1806b.lean:18:69: error: omega could not prove the goal:
+  - ZeroErrorTeeth.fixF_pow_noM depends on non-standard axiom(s): sorryAx
+  - ZeroErrorTeeth.table_M4_wrong depends on non-standard axiom(s): sorryAx
+  - ZeroErrorTeeth.ze_wrong depends on non-standard axiom(s): sorryAx
+memcap: exit 1, peak 8.89 GB of 12.00 GB cap

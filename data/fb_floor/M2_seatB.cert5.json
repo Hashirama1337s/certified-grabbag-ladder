@@ -1,0 +1,22 @@
+{
+ "M": 2,
+ "nQ": 4694,
+ "z_states": 14074,
+ "mesh_states": 7217503,
+ "Nglobal": 2048,
+ "D": "16777216",
+ "H_rate_lower_bits": "[0.934228143597373198018156076797 +/- 1.69e-31]",
+ "HYXS_upper_bits": "[0.391758813444121001268172221899 +/- 4.34e-31]",
+ "rate_lower_bits_arb": "[0.542469330153252196749983854899 +/- 3.99e-31]",
+ "rate_lower_bits_12": "0.542469330153",
+ "rate_lower_nats_12": "0.376011086735",
+ "float_rate_estimate_bits": "0.5424693301532544",
+ "poisson_h_max_abs": [
+  1.1386495687881995,
+  2.4111871986751607
+ ],
+ "prec_bits": 128,
+ "scheme_sha256": "4b80a0d9441b5e0d8ea3340837bd161cbdc6b8659bf8625847162d70b6bec5ff",
+ "cert_sha256": "003ea2d3cb86eae5122e210d1ceacc5a01430a42ba1b4362647602c010f60921",
+ "seconds": 138.6
+}

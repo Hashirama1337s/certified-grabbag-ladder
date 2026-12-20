@@ -1,0 +1,23 @@
+{
+ "verdict": "VALID",
+ "M": 8,
+ "R": 20,
+ "D": 1073741824,
+ "points": 820651,
+ "reachable": 820651,
+ "certified_lower": "0.245722041161",
+ "certified_lower_exact": "245722041161/1000000000000",
+ "certified_lower_nats": "0.170321540032",
+ "residual_max_upper": "0.245722041161690",
+ "argmin_point": [
+  2,
+  1,
+  0,
+  1,
+  5,
+  1,
+  3,
+  2,
+  5
+ ]
+}

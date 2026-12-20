@@ -1,0 +1,32 @@
+# CITED-WORKS: one row per outside work this paper cites. Tab-separated: id <TAB> object <TAB> aliases <TAB> locator.
+# id = arXiv id or DOI; object = what that work did, in plain words, naming the object (e.g. 'certified Ricci-flat metric on the Fermat quartic K3'); aliases = other names, | separated.
+# Seeded by `lab.py cites-seed`: the object column starts as the citing line - rewrite it.
+2611.24700	grabbag channel (M-ball trapdoor): order (K/(M+1))^(2/3) of capacity with and without feedback; monotonicity in M posed open	grabbag|many-ball trapdoor|Chen-Sakai	PAPER.md:9
+10.5281/zenodo.24443962	certified window for the trapdoor channel capacity without feedback, 0.5749319 <= C <= 0.5749683	certified-trapdoor-channel	PAPER.md:96
+2401.05102	duality upper bound on feedback capacity of finite-state channels via Q-graphs	Q-graph dual|duality bound	PAPER.md:211
+1911.02113	computable upper bounds on capacity of finite-state channels; trapdoor no-feedback C <= log2(3/2); order-k dual	trapdoor upper bound|log2(3/2)	PAPER.md:218
+10.1109/TIT.1987.1057372	permuting relay channel solved: rate log of maximum eigenvalue (unread)	Kobayashi 1987|permuting relay	PAPER.md:276
+10.1109/ISIT.1995.550314	organizer minimum achievable diversity via semigroups of nonnegative matrices (unread)	Hollmann-Vanroose	PAPER.md:277
+10.1007/978-3-642-36899-8_36	creating order and ballot sequences: exact organizer counts (unread)	Tamm 2013	PAPER.md:277
+10.1109/TIT.2002.801405	insert-then-draw bag channel of B balls, capacity order B^(-2/3) (unread)	Giles-Hajek|billiard ball channel	PAPER.md:278
+10.1109/TIT.1987.1057313	permuting jammer channel: zero-error C_J(2,beta,S0) = 1/(beta+1) known start; guess C_J(2,1) = 1/3 unknown start	Ahlswede-Kaspi|permuting channel|permuting jammer	PAPER.md:315
+10.1016/0890-5401(90)90020-i	organizer (creating order in sequence spaces): min-sum recursion, stretch-and-cut, rate log lambda*	Ahlswede-Ye-Zhang|AYZ|organizer rate	PAPER.md:316
+10.1109/18.669303	zero-error capacity with memory; enlightened dictator channel	Ahlswede-Cai-Zhang|ACZ	PAPER.md:318
+10.1109/ISIT.1993.748525	permuting jammer with three input symbols, known start: C_J(3,beta,S0) = log 3/(beta+1)	Chan 1993	PAPER.md:320
+10.1287/opre.22.3.519	bounds on the average return of a policy in Markov decision processes (Odoni-type bounds)	Hordijk-Tijms|Odoni bounds	PAPER.md:322
+1604.01878	Q-graph single-letter upper bound on feedback capacity of unifilar finite-state channels	Sabag-Permuter-Pfister|Q-graph	PAPER.md:323
+10.1257/aer.101.6.2590	Bayesian persuasion: splitting a belief into a lottery of posteriors (concavification)	Kamenica-Gentzkow|belief splitting	PAPER.md:326
+10.1287/opre.39.1.162	grid-based bounds for partially observed Markov decision processes	Lovejoy|belief grid	PAPER.md:327
+10.1109/TIT.2008.924681	feedback capacity of the trapdoor channel = log2 golden ratio	PCVW|chemical channel|trapdoor feedback	PAPER.md:329
+10.1109/ISIT.2007.4557493	trapdoor/chemical channel with feedback: log golden ratio, also zero-error	PCVW ISIT 2007	PAPER.md:329
+10.1002/j.1538-7305.1948.tb01338.x	mathematical theory of communication; noiseless channel capacity root equation	Shannon 1948	PAPER.md:331
+10.1109/TIT.1956.1056798	zero-error capacity of a noisy channel; feedback can raise it	Shannon 1956	PAPER.md:332
+10.1007/978-1-4757-6048-4_48	overview of ordering in sequence spaces (organizer line)	Vanroose overview	PAPER.md:333
+0907.1956	zero-error feedback capacity of finite-state channels via dynamic programming	Zhao-Permuter	PAPER.md:334
+1907.08063	graph-based encoders (Q-graph lower bounds) for finite-state channels with feedback	Sabag-Huleihel-Permuter|graph-based encoders	PAPER.md:442
+10.1109/ISIT.2016.7541308	binary chemical channel feedback capacity constant on an interval of drawing probabilities (not opened)	Wu-Anastasopoulos|chemical channel	PAPER.md:444
+10.1109/TIT.2014.2368553	deletion-channel capacity upper bounds by channel fragmentation (abstract read)	Rahmati-Duman	PAPER.md:445
+2611.36585	deletion-channel capacity lower bounds via channel composition	Aghajan-Duman	PAPER.md:446
+10.1287/opre.17.5.857	Odoni bounds on the maximal gain of Markov decision processes (not opened)	Odoni 1969|Odoni bounds	PAPER.md:451
+10.1109/TIT.1963.1057832	Horstein median-split (bisection) feedback scheme	Horstein|bisection rule	PAPER.md:447
+2006.00892	zero-error feedback capacity of a class of finite-state additive-noise channels; C0F <= C there	Saberi-Farokhi-Nair	PAPER.md:213

@@ -1,0 +1,148 @@
+{
+ "verdict": "FAILED",
+ "failures": [
+  "P1_M9"
+ ],
+ "routes_lost": [],
+ "step_errors": {},
+ "items": {
+  "PIN": {
+   "pass": true,
+   "info": {
+    "mismatch": []
+   }
+  },
+  "C6": {
+   "pass": true,
+   "info": {
+    "certified_lower": "0.293278373613",
+    "ref": "293278373613/1000000000000"
+   }
+  },
+  "P1_M7": {
+   "pass": true,
+   "info": {
+    "role": "REACH (referee promise)",
+    "A": "265762803759/1000000000000",
+    "B": "27000853899/100000000000",
+    "L": "27000853899/100000000000",
+    "threshold": "27/100",
+    "margin": "0.000008538990"
+   }
+  },
+  "P1_M9": {
+   "pass": false,
+   "info": {
+    "role": "REACH (referee promise)",
+    "A": "218152004907/1000000000000",
+    "B": "44001959347/200000000000",
+    "L": "44001959347/200000000000",
+    "threshold": "23/100",
+    "margin": "-0.009990203265"
+   }
+  },
+  "P2_M7": {
+   "pass": true,
+   "info": {
+    "role": "COVERAGE (lead prediction from dev twins)",
+    "L": "27000853899/100000000000",
+    "threshold": "131/500",
+    "margin": "0.008008538990"
+   }
+  },
+  "P2_M9": {
+   "pass": true,
+   "info": {
+    "role": "COVERAGE (lead prediction from dev twins)",
+    "L": "44001959347/200000000000",
+    "threshold": "53/250",
+    "margin": "0.008009796735"
+   }
+  },
+  "V9": {
+   "pass": true,
+   "info": {
+    "role": "feedback-specific floor at M = 9 above the no-feedback ceiling",
+    "L9": "44001959347/200000000000",
+    "nofb_ceiling": "184020759483/1000000000000"
+   }
+  },
+  "B7": {
+   "pass": true,
+   "info": {
+    "role": "beats the best certified M = 7 floor (lead's coin flip)",
+    "L7": "27000853899/100000000000",
+    "null7": "266714741589/1000000000000"
+   }
+  },
+  "SANE": {
+   "pass": true,
+   "info": {
+    "floor_above_sealed_ceiling": []
+   }
+  },
+  "GB_M7": {
+   "pass": true,
+   "info": {
+    "schemes": 2,
+    "max_abs_diff": "0"
+   }
+  },
+  "GB_M9": {
+   "pass": true,
+   "info": {
+    "schemes": 2,
+    "max_abs_diff": "0"
+   }
+  },
+  "PLANT_FLIP": {
+   "pass": true,
+   "info": {
+    "flip": "4035670703/500000000000",
+    "honest_A": "265762803759/1000000000000"
+   }
+  },
+  "PLANT_DROP": {
+   "pass": true,
+   "info": {
+    "verdict": "REJECT",
+    "reason": "closure fails: [11, 0, 2, 3, 0, 2, 4, 2] from [3, 0, 1, 1, 0, 2, 9, 8]"
+   }
+  },
+  "SCORER_CTRL": {
+   "pass": true,
+   "info": {
+    "accepted_nulls": [],
+    "rejected_exact": []
+   }
+  }
+ },
+ "descriptive": {
+  "NEAR6_descriptive": {
+   "q45": "291760730139/1000000000000",
+   "median_C6": "293278373613/1000000000000",
+   "q45_below_median": true,
+   "gap": "0.001517643474"
+  },
+  "STEP_8to9_descriptive": {
+   "L9": "44001959347/200000000000",
+   "L8": "245060990681/1000000000000",
+   "L9_below_L8": true
+  },
+  "NULL9_theory_free_descriptive": {
+   "quadratic": {
+    "null": "118806522489/500000000000",
+    "L9_above": false
+   },
+   "linear_7_8": {
+    "null": "223407241267/1000000000000",
+    "L9_above": false
+   }
+  },
+  "M7_vs_old_sealed_floor": {
+   "L7": "27000853899/100000000000",
+   "old": "53342948019/200000000000",
+   "above": true
+  }
+ }
+}

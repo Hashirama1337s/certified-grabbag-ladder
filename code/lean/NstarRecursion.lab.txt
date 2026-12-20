@@ -1,0 +1,37 @@
+lean: <lab>/zeroerror/lean/nstarrecursion.lean  sha256 663e28b9da5a0612  34 theorem(s): ZeroError.Nstar_isNstar, ZeroError.IsNstar.one_le, ZeroError.IsNstar.le_succ, ZeroError.IsNstar.monotone, ZeroError.IsNstar.propP, ZeroError.IsNstar.unique, ZeroError.pow_sub_eq, ZeroError.exch, ZeroError.split_ge, ZeroError.IsNstar.le_lam_pow, ZeroError.IsNstar.lam_pow_le, ZeroError.IsNstar.tendsto_rate, ZeroError.rate_even, ZeroError.fixF_pow, ZeroError.fixF, ZeroError.lambda_exists, ZeroError.thmB_uncond, ZeroError.fixF_uncond, ZeroError.rate_gt_of_pow, ZeroError.thmC_M2, ZeroError.thmC_M3, ZeroError.thmC_M4, ZeroError.thmC_M5, ZeroError.thmC_M6, ZeroError.thmU_M1, ZeroError.eq_of_localRec, ZeroError.table_M1, ZeroError.table_M2, ZeroError.table_M3, ZeroError.table_M4, ZeroError.table_M5, ZeroError.table_M6, ZeroError.M4_T20_only_24split, ZeroError.M4_T21_tie
+  ok   ZeroError.Nstar_isNstar  axioms: propext, Classical.choice, Quot.sound
+  ok   ZeroError.IsNstar.one_le  axioms: propext, Quot.sound
+  ok   ZeroError.IsNstar.le_succ  axioms: propext, Quot.sound
+  ok   ZeroError.IsNstar.monotone  axioms: propext, Classical.choice, Quot.sound
+  ok   ZeroError.IsNstar.propP  axioms: propext, Classical.choice, Quot.sound
+  ok   ZeroError.IsNstar.unique  axioms: propext, Quot.sound
+  ok   ZeroError.pow_sub_eq  axioms: propext, Classical.choice, Quot.sound
+  ok   ZeroError.exch  axioms: propext, Classical.choice, Quot.sound
+  ok   ZeroError.split_ge  axioms: propext, Classical.choice, Quot.sound
+  ok   ZeroError.IsNstar.le_lam_pow  axioms: propext, Classical.choice, Quot.sound
+  ok   ZeroError.IsNstar.lam_pow_le  axioms: propext, Classical.choice, Quot.sound
+  ok   ZeroError.IsNstar.tendsto_rate  axioms: propext, Classical.choice, Quot.sound
+  ok   ZeroError.rate_even  axioms: propext, Classical.choice, Quot.sound
+  ok   ZeroError.fixF_pow  axioms: propext, Classical.choice, Quot.sound
+  ok   ZeroError.fixF  axioms: propext, Classical.choice, Quot.sound
+  ok   ZeroError.lambda_exists  axioms: propext, Classical.choice, Quot.sound
+  ok   ZeroError.thmB_uncond  axioms: propext, Classical.choice, Quot.sound
+  ok   ZeroError.fixF_uncond  axioms: propext, Classical.choice, Quot.sound
+  ok   ZeroError.rate_gt_of_pow  axioms: propext, Classical.choice, Quot.sound
+  ok   ZeroError.thmC_M2  axioms: propext, Classical.choice, Quot.sound
+  ok   ZeroError.thmC_M3  axioms: propext, Classical.choice, Quot.sound
+  ok   ZeroError.thmC_M4  axioms: propext, Classical.choice, Quot.sound
+  ok   ZeroError.thmC_M5  axioms: propext, Classical.choice, Quot.sound
+  ok   ZeroError.thmC_M6  axioms: propext, Classical.choice, Quot.sound
+  ok   ZeroError.thmU_M1  axioms: propext, Classical.choice, Quot.sound
+  ok   ZeroError.eq_of_localRec  axioms: propext, Classical.choice, Quot.sound
+  ok   ZeroError.table_M1  axioms: propext, Classical.choice, Quot.sound
+  ok   ZeroError.table_M2  axioms: propext, Classical.choice, Quot.sound
+  ok   ZeroError.table_M3  axioms: propext, Classical.choice, Quot.sound
+  ok   ZeroError.table_M4  axioms: propext, Classical.choice, Quot.sound
+  ok   ZeroError.table_M5  axioms: propext, Classical.choice, Quot.sound
+  ok   ZeroError.table_M6  axioms: propext, Classical.choice, Quot.sound
+  ok   ZeroError.M4_T20_only_24split  axioms: propext, Classical.choice, Quot.sound
+  ok   ZeroError.M4_T21_tie  axioms: propext, Classical.choice, Quot.sound
+PASS  lean 15660435f0  22 s  - checked by Lean's kernel. This proves the statement AS WRITTEN in Lean; a second seat must confirm it matches the claim (lean-check skill). Cite with `settle ... --lean 15660435f0`.
+memcap: exit 0, peak 8.98 GB of 12.00 GB cap

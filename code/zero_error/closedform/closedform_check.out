@@ -1,0 +1,43 @@
+P0 Lean-table controls M=1..6: PASS
+P0 negative/positive controls of the window test: PASS
+
+Part A: lock-in certificates (exact, window test to u=3000)
+ M  a0 b0   U0  window[d]        d on window                   last balanced failure  lock-in from u  control(to 3000)
+ 1   1  2    4  (1, 3)         [0, 1, 1]                          None             2   True
+ 2   2  2    8  (4, 7)         [0, 1, 1, 2]                          5             6   True
+ 3   2  3   10  (5, 9)         [0, 1, 1, 1, 2]                    None             4   True
+ 4   3  3  none  (no nondecreasing window of length M+2 up to u=3000)
+ 5   3  4   17  (10, 16)       [0, 1, 1, 1, 1, 2, 2]                10            11   True
+ 6   4  4   22  (14, 21)       [0, 1, 1, 1, 1, 2, 2, 2]             17            18   True
+ 7   4  5   24  (15, 23)       [0, 1, 1, 1, 1, 1, 2, 2, 2]          13            14   True
+ 8   5  5  none  (no nondecreasing window of length M+2 up to u=3000)
+ 9   5  6   32  (21, 31)       [0, 1, 1, 1, 1, 1, 1, 2, 2, 2, 2]       21            22   True
+10   6  6  none  (no nondecreasing window of length M+2 up to u=3000)
+11   6  7   48  (35, 47)       [1, 2, 2, 2, 2, 3, 3, 3, 4, 4, 4, 5, 6]       33            34   True
+12   7  7  none  (no nondecreasing window of length M+2 up to u=3000)
+13   7  8   48  (33, 47)       [0, 1, 1, 1, 1, 1, 1, 1, 1, 2, 2, 2, 2, 2, 2]       33            34   True
+14   8  8   54  (38, 53)       [0, 1, 1, 1, 1, 1, 1, 1, 1, 2, 2, 2, 2, 2, 2, 2]       45            46   True
+
+Part B
+M=5: U0=17, theorem gives N(u)=N(u-3)+N(u-4) for u>=15; direct check covers u<15; lock-in from u=11; u=10: N=3, N(7)+N(6)=4
+M=6: U0=22, theorem gives N(u)=2N(u-4) for u>=20; lock-in from u=18, last failure u=17: N=7, 2N(u-4)=8
+   class u = 4k+0: N = 3*2^(k-3); holds for every u >= 12 in class (to 200); also holds at isolated earlier u: []; first failure below: 8
+   class u = 4k+1: N = 7*2^(k-4); holds for every u >= 17 in class (to 200); also holds at isolated earlier u: []; first failure below: 13
+   class u = 4k+2: N = 1*2^(k-1); holds for every u >= 6 in class (to 200); also holds at isolated earlier u: []; first failure below: 2
+   class u = 4k+3: N = 5*2^(k-3); holds for every u >= 15 in class (to 200); also holds at isolated earlier u: []; first failure below: 11
+
+Part C: M = 4
+C1 base T=3..8 (T, N*, closed form): [(3, 1, 1), (4, 1, 1), (5, 2, 2), (6, 2, 2), (7, 2, 2), (8, 3, 3)]
+C2 parity forms of the ceilings: A(j) j=2..60, B(j), C(j) j=1..60 exact: PASS
+C3 induction step, T = 3k + r, k >= 3; candidates s1 = N(T-1)+N(T-5), s2 = N(T-2)+N(T-4), s3 = 2N(T-3), in units of 1/48: (coef of q, const), q = 2^k
+   r=0 k even: target (Fraction(20, 1), Fraction(16, 1))  s1 (Fraction(22, 1), Fraction(32, 1))  s2 (Fraction(20, 1), Fraction(16, 1))  s3 (Fraction(20, 1), Fraction(64, 1))  -> min attained by s[2] for all k>=3; extra tie at q=8 (k=3) by s[]; all diffs>=0: True
+   r=0 k odd : target (Fraction(20, 1), Fraction(32, 1))  s1 (Fraction(22, 1), Fraction(16, 1))  s2 (Fraction(20, 1), Fraction(32, 1))  s3 (Fraction(20, 1), Fraction(32, 1))  -> min attained by s[2, 3] for all k>=3; extra tie at q=8 (k=3) by s[1]; all diffs>=0: True
+   r=1 k even: target (Fraction(24, 1), Fraction(0, 1))  s1 (Fraction(28, 1), Fraction(32, 1))  s2 (Fraction(26, 1), Fraction(64, 1))  s3 (Fraction(24, 1), Fraction(0, 1))  -> min attained by s[3] for all k>=3; extra tie at q=8 (k=3) by s[]; all diffs>=0: True
+   r=1 k odd : target (Fraction(24, 1), Fraction(0, 1))  s1 (Fraction(28, 1), Fraction(64, 1))  s2 (Fraction(26, 1), Fraction(32, 1))  s3 (Fraction(24, 1), Fraction(0, 1))  -> min attained by s[3] for all k>=3; extra tie at q=8 (k=3) by s[]; all diffs>=0: True
+   r=2 k even: target (Fraction(32, 1), Fraction(16, 1))  s1 (Fraction(34, 1), Fraction(32, 1))  s2 (Fraction(32, 1), Fraction(16, 1))  s3 (Fraction(32, 1), Fraction(64, 1))  -> min attained by s[2] for all k>=3; extra tie at q=8 (k=3) by s[]; all diffs>=0: True
+   r=2 k odd : target (Fraction(32, 1), Fraction(32, 1))  s1 (Fraction(34, 1), Fraction(16, 1))  s2 (Fraction(32, 1), Fraction(32, 1))  s3 (Fraction(32, 1), Fraction(32, 1))  -> min attained by s[2, 3] for all k>=3; extra tie at q=8 (k=3) by s[1]; all diffs>=0: True
+C4 closed forms vs recursion, T=3..3000: mismatches [] (count 0)
+C5 attainer sets vs proof's table, T=9..3000: mismatches [] (count 0)
+
+ALL CHECKS PASS
+memcap: exit 0, peak 0.01 GB of 3.00 GB cap

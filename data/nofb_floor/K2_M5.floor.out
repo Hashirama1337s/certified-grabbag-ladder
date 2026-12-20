@@ -1,0 +1,10 @@
+floor_cert: M=5 K=2 input=M5_a861.txt (sha256 6244c65b9f243fd3) N=23
+  published kernel sha256 a7a0ae2477ec8807, trapcommon 0146463961db72fa
+  hidden states 576; pi unique (rank n-1 checked), exact; amin 7.2333e-05; nb 15
+  E_pi H(W) enclosure [0.599626456961976 +/- 4.04e-16]
+  L_comp (exact combination of float entropies, minus EH_up) ~ 0.254471458512929
+  rigorous kernel error bound E <= 6.720e-13 (rounded UP)
+  CERTIFIED L_N >= 0.25447145851225 (rounded DOWN)
+  time 213.1s
+VERDICT: PASS
+memcap: exit 0, peak 2.06 GB of 8.00 GB cap

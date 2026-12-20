@@ -1,0 +1,7 @@
+sha256 1194517714c5caa9
+cert nf_ceil_M7_k10.json: M=7 K=2 k=10 states=8192 state-actions=16384 (all checked); T rows in open simplex: PASS
+  rho_up <= 0.213191165596 (exact rational, rounded UP)  [15 dp: 0.213191165595433]  argmax (z, x_1..x_k, a) = (6, '1111001001', 1)
+  span h <= 0.448919561  rho_up exact = 16890744314400402502166031577/79228162514264337593543950336
+  (S1) kernel vs balls PASS  (S3) recursion vs paths PASS  (S4) certificate g_up vs paths skipped (large)
+VERDICT: PASS
+memcap: exit 0, peak 0.40 GB of 8.00 GB cap

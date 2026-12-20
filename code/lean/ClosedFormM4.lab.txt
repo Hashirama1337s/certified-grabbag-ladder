@@ -1,0 +1,16 @@
+lean: <lab>/zeroerror/lean/closedformm4.lean  sha256 1f14000db0afffc0  12 theorem(s): ClosedFormM4.Nstar_isNstar, ClosedFormM4.nstar_isM4, ClosedFormM4.step, ClosedFormM4.base_vals, ClosedFormM4.ind_step, ClosedFormM4.M4_integer, ClosedFormM4.M4_three, ClosedFormM4.ceil_eq_of, ClosedFormM4.M4_ceil, ClosedFormM4.nstar_M4_integer, ClosedFormM4.nstar_M4_ceil, ClosedFormM4.nstar_M4_mod6
+  ok   ClosedFormM4.Nstar_isNstar  axioms: propext, Classical.choice, Quot.sound
+  ok   ClosedFormM4.nstar_isM4  axioms: propext, Classical.choice, Quot.sound
+  ok   ClosedFormM4.step  axioms: propext, Quot.sound
+  ok   ClosedFormM4.base_vals  axioms: propext, Classical.choice, Quot.sound
+  ok   ClosedFormM4.ind_step  axioms: propext, Quot.sound
+  ok   ClosedFormM4.M4_integer  axioms: propext, Classical.choice, Quot.sound
+  ok   ClosedFormM4.M4_three  axioms: propext, Quot.sound
+  ok   ClosedFormM4.ceil_eq_of  axioms: propext, Classical.choice, Quot.sound
+  ok   ClosedFormM4.M4_ceil  axioms: propext, Classical.choice, Quot.sound
+  ok   ClosedFormM4.nstar_M4_integer  axioms: propext, Classical.choice, Quot.sound
+  ok   ClosedFormM4.nstar_M4_ceil  axioms: propext, Classical.choice, Quot.sound
+  ok   ClosedFormM4.nstar_M4_mod6  axioms: propext, Classical.choice, Quot.sound
+toolchain: leanprover/lean4:v4.36.0-rc2
+PASS  lean 1149863684  22 s  - checked by Lean's kernel. This proves the statement AS WRITTEN in Lean.
+(rendered from the lab ledger row 1149863684; full log kept in the lab)

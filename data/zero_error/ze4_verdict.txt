@@ -1,0 +1,10 @@
+control T=1..18: HOLD
+P19: predicted 32 -> HOLD
+P20: predicted 43 -> HOLD
+P21: predicted 54 -> FAILED(coverage)
+P22: predicted 64 -> UNREACHED
+P23: predicted 86 -> UNREACHED
+P24: predicted 107 -> UNREACHED
+NULL-33: REFUTED at T=[20]
+NULL-24: REFUTED at T=[19]
+OVERALL: FAILED

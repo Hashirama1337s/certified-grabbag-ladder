@@ -1,0 +1,8 @@
+sha256 f61ce748af4d88ae
+cert U_K3M2_c_M2K3_k5.json: M=2 K=3 k=5 states=1458 state-actions=4374 (all checked); T rows in open simplex: PASS
+  rho_up <= 0.760937307321 (exact rational, rounded UP)  [15 dp: 0.760937307320342]  argmax (z, x_1..x_k, a) = ((0, 0, 2), '20102', 2)
+  span h <= 0.822477561  rho_up exact = 1705473115359536379571/2241279404955710521344
+  (S1) kernel vs balls PASS  (S3) recursion vs paths PASS  (S4) certificate g_up vs paths skipped (large)
+  claim U = 0.760937307321: ACCEPTED
+VERDICT: PASS
+memcap: exit 0, peak 0.40 GB of 6.00 GB cap

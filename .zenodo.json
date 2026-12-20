@@ -1,0 +1,112 @@
+{
+ "upload_type": "publication",
+ "publication_type": "preprint",
+ "title": "The grabbag ladder: certified capacities of the many-ball trapdoor channel, and its zero-error feedback capacity",
+ "creators": [
+  {
+   "name": "Moki & Julio"
+  }
+ ],
+ "description": "<h3>In plain words</h3><p><strong>The question.</strong> Put M balls, black and white, in a bag. To send a message you drop in one ball of a chosen colour; one ball, picked at random from all M + 1, falls out, and that is all the receiver sees. With one ball this is Blackwell's 1961 trapdoor channel. Chen and Sakai (2026) asked whether a bigger bag always carries less. For bags of 1 to 9 balls, how many bits per use get through, with and without the sender seeing what falls out?</p><p><strong>The analogy.</strong> Think of a cloakroom where, each time you hand in a coat, the attendant gives a random coat from the rack to your friend at the exit. With a tiny rack your coat often comes straight back out and your friend learns a lot; with a big rack your coat is lost among older ones, and the coats coming out say less about what you just did. The rack is the bag.</p><p><strong>The surprise.</strong> A bag with one more ball is exactly the smaller bag plus a one-ball pocket and a spinner that says 'swap' once in every M + 2 turns. So a bigger bag never carries more, at every size; stacked, a bag of M balls is a clean wire followed by M pockets with spinners 1/2, 1/3, ..., 1/(M+1). And with feedback and zero errors (two colours, known starting bag), the exact rate for every bag size is log2 of the root of a two-term equation that Ahlswede, Ye and Zhang solved in 1990 for a different, tidy-up problem; for an even number of balls it is 2/(M+2) bits.</p><p><strong>What nobody knew.</strong> To our knowledge these are the first numerical capacity values for any bag of two or more balls, and no work after Ahlswede and Kaspi's 1987 guess of 1/3 bit for their unknown-start channel states or bounds it; we show it is at least 4/11.</p><p><strong>Where we are.</strong> Certified floors and ceilings for 1 to 9 balls; every step down is strict, with feedback by at least 0.001599527124 bit (8 to 9 balls) and without by at least 0.000845309464 bit; feedback helps at every size from 1 to 9. With feedback, judged by the worst starting bag, the two-ball bag carries at least 0.54246 and at most 0.54249 bit per use. Of the thirteen sealed tests, seven predictions held, one held as a certification of a value already seen, and five failed and stay on the record; strictness for every size is open.</p><p><strong>Why it matters.</strong> Channels with memory are everywhere, from molecules to network buffers; the bag is their cleanest model, and certified numbers turn guesses into checkable facts.</p><p><strong>Magic trick.</strong> A bag of ten balls is secretly a bag of nine balls, one pocket and one 1-in-11 spinner.</p><p>Figures and tables: see the GitHub repository linked below.</p><h3>For specialists</h3><p><strong>Results.</strong> Grabbag channel (Chen-Sakai arXiv 2611.24700), K = 2, worst initial state, bits per use. Certified bounds show C_{M+1} &lt; C_M for M = 1..8 (bags of 1 to 9 balls), with and without feedback. Example: 0.542469330153 &lt;= C^fb_2 &lt;= 0.542481386712; at M = 9 the certified feedback floor 0.224101184983 exceeds the certified no-feedback ceiling 0.184020759483, and the same holds at every M = 1..9. Brackets for K = 3, M = 1..3 without feedback. Pocket Lemma: the capacity is nonincreasing in M for every M &gt;= 1 and K &gt;= 2, with and without feedback, answering the non-strict form of the question Chen and Sakai leave open (Sec. VI); the proof follows the template of their Proposition 1, with a one-ball pocket and coin probability 1/(M+2) as the ingredient we add. Companions: with feedback the worst start equals a known one-colour start (Flush lemma); each step down is at least the rate at which a good code for the bigger bag reveals the coin times; without feedback each step is at most h_b(1/(M+2)). Certified shapes, not explained: (M+1)^(2/3) C^fb_M rises from M = 1 to 4 and falls by M = 8, and the gain ratio C^fb/C rises from M = 1 to 4.</p><p><strong>Zero error.</strong> The zero-error feedback capacity of the M-ball permuting jammer channel (known start) equals log2 lambda_M, lambda^-a + lambda^-b = 1, a = floor(M/2)+1, b = ceil(M/2)+1: the organizer rate v(oo, M+1, 0) of Ahlswede, Ye and Zhang (1990, Prop. 3 / Thm 3). Our contribution is the channel identity: a sender strategy and a converse via a chip-spread window law. Since log2 lambda_M &gt; 1/(M+1) (Ahlswede-Kaspi 1987, Thm 1), feedback strictly increases zero-error capacity for every M. Exact counts N(T) of the 4-ball game to T = 24 (N(19..24) = 32, 43, 54, 64, 86, 107, sealed as predictions and confirmed by an independent solver) coincide with AYZ's recursion (eq. (3.11)), which they introduced for a covering problem without a table; a lock-in lemma gives closed forms of that recursion for M = 4, 5, 6 (refereed hand proofs; the M = 4 forms also Lean-checked; to our knowledge not stated elsewhere). An explicit 16-word code of length 11 gives C_J(2,1) &gt;= 4/11 for the permuting jammer with unknown initial state, disproving the value 1/3 guessed by Ahlswede and Kaspi (1987, Sec. IV.2). For M = 1..8 and every known start the zero-error feedback capacity exceeds the Shannon capacity without feedback (M = 1 follows from published numbers; M = 2..8 to our knowledge not stated elsewhere); by Chen-Sakai's eq. (20) the order reverses for every M &gt;= 162,700.</p><p><strong>Methods.</strong> Feedback floors: finite-state input schemes on a belief lattice (a randomised-node variant of the Q-graph lower bound of Sabag-Permuter-Pfister and Sabag-Huleihel-Permuter, belief splitting as in Kamenica-Gentzkow, grids as in Lovejoy), found by point-based value iteration and certified with an exact rational average-reward (Poisson-equation) bound of Odoni type (at M = 2 an arb interval certificate; at M = 9 the sealed scorer was a faster screening certifier whose value the exact certifier reproduced digit for digit) (Odoni 1969; Hordijk-Tijms 1974); to our knowledge this combination has not been used to certify feedback-capacity floors. Feedback ceilings: Q-graph duality bound checked with two interval engines. No-feedback ceilings: a collapsed feedforward dual in exact rationals; floors: Markov-input block-entropy bounds on our earlier certified kernel (floating point with a proven rounding-error bound).</p><p><strong>Checks and limits.</strong> Every certified number was produced inside a pre-registered (hashed) test; the scorecard lists eight held (seven predictions and one certification after the fact) and five failed. The Pocket Lemma and the zero-error theorems are hand proofs re-derived by hostile internal referee seats; Lean 4 checks the recursion facts, the M = 4 table, the M = 4 closed forms and the 4/11 bound (not the game-value identity); not yet reviewed by a human expert. Feedback floors reach the worst initial state through Permuter et al. 2008 Thm 3 and our Flush lemma; ceilings need no transfer; only the no-feedback floors need a transfer: Chen-Sakai eq. (102), or alternatively our slot-coupling bound plus Gallager's finite-state coding theorem (cited, not re-read). Unread sources (to our knowledge not containing these results; corrections welcome): Kobayashi 1987, Ye 1988 thesis, Hollmann-Vanroose 1995, Tamm 1996/1998/2013, Giles-Hajek 2002, Gastpar 2002.</p><p><strong>Open doors.</strong> Prove the strict fall C_{M+1} &lt; C_M for every M. Find the exact value of C_J(2,1), now between 4/11 and 1/2. Decide whether an unknown starting bag costs anything with feedback and zero error. Find the limit of M^(2/3) C_M (open according to Chen and Sakai). Find the zero-error feedback capacity of the three-colour bag. Decide whether the two-ball feedback capacity has a closed form. Bound the rate of Horstein's bisection rule on the bag.</p><p><strong>Reproduce.</strong> python tools/check_pins.py checks every file; python tools/make_atlas.py and tools/fill_numbers.py --check rebuild every printed number; python tools/reproduce.py re-runs the checkers on the shipped certificates.</p><p>Prepared with AI assistance; what was checked, and by what, is stated above.</p>",
+ "access_right": "open",
+ "license": "cc-by-4.0",
+ "version": "1.0",
+ "language": "eng",
+ "keywords": [
+  "trapdoor channel",
+  "grabbag channel",
+  "permuting channel",
+  "channels with memory",
+  "feedback capacity",
+  "zero-error capacity",
+  "finite-state channels",
+  "certified bounds",
+  "interval arithmetic",
+  "Q-graph",
+  "Lean 4",
+  "pre-registered tests"
+ ],
+ "related_identifiers": [
+  {
+   "relation": "isSupplementTo",
+   "identifier": "https://github.com/Hashirama1337s/certified-grabbag-ladder/tree/v1.0",
+   "resource_type": "software",
+   "scheme": "url"
+  },
+  {
+   "relation": "continues",
+   "identifier": "10.5281/zenodo.24443962",
+   "scheme": "doi"
+  },
+  {
+   "relation": "references",
+   "identifier": "arXiv:2611.24700",
+   "scheme": "arxiv"
+  },
+  {
+   "relation": "references",
+   "identifier": "10.1109/TIT.1987.1057313",
+   "scheme": "doi"
+  },
+  {
+   "relation": "references",
+   "identifier": "10.1016/0890-5401(90)90020-i",
+   "scheme": "doi"
+  },
+  {
+   "relation": "references",
+   "identifier": "10.1109/TIT.2008.924681",
+   "scheme": "doi"
+  },
+  {
+   "relation": "references",
+   "identifier": "arXiv:1604.01878",
+   "scheme": "arxiv"
+  },
+  {
+   "relation": "references",
+   "identifier": "arXiv:1911.02113",
+   "scheme": "arxiv"
+  },
+  {
+   "relation": "references",
+   "identifier": "arXiv:2401.05102",
+   "scheme": "arxiv"
+  },
+  {
+   "relation": "references",
+   "identifier": "arXiv:0907.1956",
+   "scheme": "arxiv"
+  },
+  {
+   "relation": "references",
+   "identifier": "arXiv:1907.08063",
+   "scheme": "arxiv"
+  },
+  {
+   "relation": "references",
+   "identifier": "10.1109/ISIT.2007.4557493",
+   "scheme": "doi"
+  },
+  {
+   "relation": "references",
+   "identifier": "10.1287/opre.17.5.857",
+   "scheme": "doi"
+  },
+  {
+   "relation": "references",
+   "identifier": "10.1287/opre.22.3.519",
+   "scheme": "doi"
+  },
+  {
+   "relation": "references",
+   "identifier": "10.1287/opre.39.1.162",
+   "scheme": "doi"
+  },
+  {
+   "relation": "references",
+   "identifier": "10.1257/aer.101.6.2590",
+   "scheme": "doi"
+  }
+ ]
+}

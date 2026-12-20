@@ -1,0 +1,2 @@
+VALID {"M": 5, "nodes": 4096, "inequalities": 49152, "rho_needed_arb": "0.344137028313420", "rho_needed_iv": "0.344137028313420", "argmax": [2, 62, 1], "rho_claimed": "0.344137028314", "certified_upper": "0.344137028314"}
+memcap: exit 0, peak 0.41 GB of 6.00 GB cap

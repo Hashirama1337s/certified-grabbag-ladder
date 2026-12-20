@@ -1,0 +1,3 @@
+reh: M=9 R=17 points 1349923 float gain 0.224101184984 resid min 0.224101184984 max 0.224101184984 span 1.110e-15 bicgstab_info [0, -10, -10] t=17.6s
+reh: replaced h (old h had 618 exact zeros)
+memcap: exit 0, peak 3.32 GB of 9.00 GB cap

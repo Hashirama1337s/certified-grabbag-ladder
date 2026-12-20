@@ -1,0 +1,6 @@
+it 0 points 1651969 t=30s float gain 0.2191486016 span 1.5e-13 NEW BEST
+it 1 points 1384163 t=1748s float gain 0.2236829806 span 3.2e-13 NEW BEST
+it 2 points 1350540 t=3275s float gain 0.2241011850 span 2.0e-13 NEW BEST
+best iterate 2 of 3 float gain 0.2241011850
+exact closure points 1349923 total 3885s
+memcap: exit 0, peak 6.25 GB of 9.00 GB cap

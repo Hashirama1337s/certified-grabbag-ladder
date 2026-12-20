@@ -1,0 +1,11 @@
+floor_cert: M=2 K=2 input=M2_a862.txt (sha256 8be576758c1479e6) N=22
+  published kernel sha256 a7a0ae2477ec8807, trapcommon 0146463961db72fa
+  hidden states 576; pi unique (rank n-1 checked), exact; amin 1.2900e-04; nb 15
+  E_pi H(W) enclosure [0.468781160108038 +/- 3.33e-16]
+  L_comp (exact combination of float entropies, minus EH_up) ~ 0.426932512651744
+  rigorous kernel error bound E <= 6.231e-13 (rounded UP)
+  CERTIFIED L_N >= 0.42693251265112 (rounded DOWN)
+  claim L = 0.426932512651: ACCEPTED
+  time 163.1s
+VERDICT: PASS
+memcap: exit 0, peak 1.92 GB of 6.00 GB cap

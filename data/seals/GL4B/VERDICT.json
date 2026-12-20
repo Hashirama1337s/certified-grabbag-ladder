@@ -1,0 +1,239 @@
+{
+ "run": "<LAB>/ladder/gl4b/seal/runs/GL4B-20261219-091453",
+ "items": {
+  "PIN": {
+   "scored": true,
+   "pass": true,
+   "detail": {
+    "mismatch": []
+   }
+  },
+  "PRED": {
+   "scored": true,
+   "pass": true,
+   "detail": {
+    "threshold_mismatch": []
+   }
+  },
+  "C1": {
+   "scored": true,
+   "pass": true,
+   "detail": {
+    "certified_lower": "0.387935272976",
+    "expected": "0.387935272976"
+   }
+  },
+  "C2": {
+   "scored": true,
+   "pass": true,
+   "detail": {
+    "certified_lower": "0.694232979408",
+    "log2phi_floor12": "0.694241913630",
+    "gap_below_upper": "0.000008934222000"
+   }
+  },
+  "C3": {
+   "scored": true,
+   "pass": true,
+   "detail": {
+    "certified_lower": "0.219360937770",
+    "closed_form_30": "0.219360937770433568045152103980",
+    "floor_within_1e-12": true,
+    "exact_pi_contains": true
+   }
+  },
+  "C4a": {
+   "scored": true,
+   "pass": true,
+   "detail": {
+    "verdict": "REJECT",
+    "reason": "closure fails: [7, 16, 18, 7] from [6, 15, 19, 8]"
+   }
+  },
+  "C4b": {
+   "scored": true,
+   "pass": true,
+   "detail": {
+    "verdict": "REJECT",
+    "reason": "weights do not sum to 1"
+   }
+  },
+  "F5": {
+   "scored": false,
+   "pass": true,
+   "detail": {
+    "M": 5,
+    "R": 48,
+    "points": 307719,
+    "certified_lower": "0.340514948076"
+   }
+  },
+  "F6": {
+   "scored": false,
+   "pass": true,
+   "detail": {
+    "M": 6,
+    "R": 24,
+    "points": 122274,
+    "certified_lower": "0.299420298303"
+   }
+  },
+  "F7": {
+   "scored": false,
+   "pass": true,
+   "detail": {
+    "M": 7,
+    "R": 18,
+    "points": 134487,
+    "certified_lower": "0.266714740095"
+   }
+  },
+  "COV": {
+   "scored": true,
+   "pass": true,
+   "detail": {
+    "missing": []
+   }
+  },
+  "X5": {
+   "scored": true,
+   "pass": true,
+   "detail": {
+    "L5": "0.340514948076",
+    "U5_sealed": "0.344137028314",
+    "width_U5_minus_L5": "0.003622081"
+   }
+  },
+  "G5": {
+   "scored": true,
+   "pass": true,
+   "detail": {
+    "L5": "0.340514948076",
+    "L5_GL3A": "0.335408556844",
+    "gain": "0.005106391"
+   }
+  },
+  "S1": {
+   "scored": true,
+   "pass": true,
+   "detail": {
+    "model": "A3:1..5",
+    "pointwise_refuted": {
+     "5": false,
+     "6": false,
+     "7": false
+    },
+    "joint_refuted": false,
+    "thresholds": {
+     "5": "0.343896073131",
+     "6": "0.310018650677",
+     "7": "0.283343206394"
+    }
+   }
+  },
+  "S2": {
+   "scored": true,
+   "pass": true,
+   "detail": {
+    "model": "A3:2..5",
+    "pointwise_refuted": {
+     "5": false,
+     "6": false,
+     "7": false
+    },
+    "joint_refuted": false,
+    "thresholds": {
+     "5": "0.344137028315",
+     "6": "0.310435408663",
+     "7": "0.283870269784"
+    }
+   }
+  }
+ },
+ "floors": {
+  "5": "0.340514948076",
+  "6": "0.299420298303",
+  "7": "0.266714740095"
+ },
+ "descriptive": {
+  "A2:3..5": {
+   "pointwise_refuted": {
+    "5": false,
+    "6": false,
+    "7": false
+   },
+   "joint_refuted": false,
+   "refuted": false
+  },
+  "A3:3..5": {
+   "pointwise_refuted": {
+    "5": false,
+    "6": false,
+    "7": false
+   },
+   "joint_refuted": false,
+   "refuted": false
+  },
+  "N2:2..5": {
+   "pointwise_refuted": {
+    "5": false,
+    "6": false,
+    "7": false
+   },
+   "joint_refuted": false,
+   "refuted": false
+  },
+  "N2:3..5": {
+   "pointwise_refuted": {
+    "5": false,
+    "6": false,
+    "7": false
+   },
+   "joint_refuted": false,
+   "refuted": false
+  },
+  "N3:2..5": {
+   "pointwise_refuted": {
+    "5": false,
+    "6": false,
+    "7": false
+   },
+   "joint_refuted": false,
+   "refuted": false
+  },
+  "N3:3..5": {
+   "pointwise_refuted": {
+    "5": false,
+    "6": false,
+    "7": false
+   },
+   "joint_refuted": false,
+   "refuted": false
+  },
+  "N1:3..5": {
+   "pointwise_refuted": {
+    "5": false,
+    "6": false,
+    "7": false
+   },
+   "joint_refuted": false,
+   "refuted": false
+  },
+  "DET": {
+   "byte_identical_to_rs_M3_R300": true
+  }
+ },
+ "expected_false": [
+  "descriptive.A2:3..5.refuted",
+  "descriptive.A3:3..5.refuted",
+  "descriptive.N2:2..5.refuted",
+  "descriptive.N2:3..5.refuted",
+  "descriptive.N3:2..5.refuted",
+  "descriptive.N3:3..5.refuted",
+  "descriptive.N1:3..5.refuted"
+ ],
+ "label": "",
+ "main_settings": true,
+ "scored_failures": [],
+ "verdict": "HOLD"
+}

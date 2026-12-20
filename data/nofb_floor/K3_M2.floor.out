@@ -1,0 +1,8 @@
+floor_exact_K: M=2 K=3 a=16/25 N=12: hidden states 18; pi unique, exact
+  E_pi H(W) enclosure [0.738118684274138 +/- 2.97e-16]
+  L_N enclosure [0.73985452459145484890 +/- 3.30e-21]
+  L_N >= 0.739854524591 (lower endpoint, rounded DOWN)
+  (F1) kernel vs balls PASS  (F2) words vs ball paths (len<=3) PASS  (F3) PASS
+  claim L = 0.739854524591: ACCEPTED
+VERDICT: PASS
+memcap: exit 0, peak 0.01 GB of 6.00 GB cap

@@ -1,0 +1,10 @@
+floor_cert: M=4 K=2 input=M4_a861b.txt (sha256 ef450974b7d16855) N=24
+  published kernel sha256 a7a0ae2477ec8807, trapcommon 0146463961db72fa
+  hidden states 480; pi unique (rank n-1 checked), exact; amin 9.6400e-05; nb 15
+  E_pi H(W) enclosure [0.565403560063870 +/- 4.07e-16]
+  L_comp (exact combination of float entropies, minus EH_up) ~ 0.292637950504117
+  rigorous kernel error bound E <= 7.227e-13 (rounded UP)
+  CERTIFIED L_N >= 0.29263795050339 (rounded DOWN)
+  time 354.1s
+VERDICT: PASS
+memcap: exit 0, peak 1.91 GB of 8.00 GB cap

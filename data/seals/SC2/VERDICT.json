@@ -1,0 +1,257 @@
+{
+ "verdict": "FAILED",
+ "core_verdict": "HOLD",
+ "failures": [
+  "P230"
+ ],
+ "core_failures": [],
+ "routes_lost": [],
+ "step_errors": {},
+ "items": {
+  "PIN": {
+   "pass": true,
+   "role": "CORE",
+   "info": {
+    "mismatch": []
+   }
+  },
+  "FC_PLATFORM": {
+   "pass": true,
+   "role": "CORE",
+   "info": {
+    "rc": 0
+   }
+  },
+  "C9B": {
+   "pass": true,
+   "role": "CORE",
+   "info": {
+    "fastcert": "44001959347/200000000000",
+    "ref_certpy_sc1": "44001959347/200000000000"
+   }
+  },
+  "C8": {
+   "pass": true,
+   "role": "CORE",
+   "info": {
+    "fastcert": "119441186691/500000000000",
+    "ref_dev_fastcert_own": "119441186691/500000000000",
+    "role": "reproducibility control (reference is fastcert's own dev value)"
+   }
+  },
+  "C10": {
+   "pass": true,
+   "role": "CORE",
+   "info": {
+    "fastcert": "202768218387/1000000000000",
+    "ref_certpy": "202768218387/1000000000000",
+    "points": 2522895
+   }
+  },
+  "SAB": {
+   "pass": true,
+   "role": "CORE",
+   "info": {
+    "verdict": "FAULT",
+    "reason": "INSTRUMENT FAULT: dd enclosure does not contain the exact arb ball at 66 points"
+   }
+  },
+  "PLANT_DROP": {
+   "pass": true,
+   "role": "CORE",
+   "info": {
+    "verdict": "REJECT",
+    "reason": "closure fails: successor not listed, from [3, 1, 0, 0, 2, 0, 2, 8, 2, 0] (column"
+   }
+  },
+  "PLANT_FLIP": {
+   "pass": true,
+   "role": "CORE",
+   "info": {
+    "flip": "5028144573/1000000000000",
+    "honest": "110286094943/500000000000"
+   }
+  },
+  "XCHK": {
+   "pass": true,
+   "role": "CORE",
+   "info": {
+    "B16": {
+     "fastcert": "27869030763/125000000000",
+     "certpy": "27869030763/125000000000",
+     "equal": true
+    },
+    "B17": {
+     "fastcert": "224101184983/1000000000000",
+     "certpy": "224101184983/1000000000000",
+     "equal": true
+    }
+   }
+  },
+  "GB": {
+   "pass": true,
+   "role": "CORE",
+   "info": {
+    "B16": "0",
+    "B17": "0"
+   }
+  },
+  "IMP": {
+   "pass": true,
+   "role": "CORE",
+   "info": {
+    "L9": "224101184983/1000000000000",
+    "route": "B17",
+    "bar": "44001959347/200000000000",
+    "margin": "0.004091388248"
+   }
+  },
+  "P2": {
+   "pass": true,
+   "role": "CORE",
+   "info": {
+    "L9": "224101184983/1000000000000",
+    "threshold": "138/625",
+    "margin": "0.003301184983"
+   }
+  },
+  "SANE": {
+   "pass": true,
+   "role": "CORE",
+   "info": {
+    "L9": "224101184983/1000000000000",
+    "U9": "243461463557/1000000000000",
+    "V9_bar": "184020759483/1000000000000"
+   }
+  },
+  "NL": {
+   "pass": true,
+   "role": "REACH",
+   "info": {
+    "L9": "224101184983/1000000000000",
+    "null_linear_sc1bar": "223407241267/1000000000000",
+    "margin": "0.000693943716"
+   }
+  },
+  "P230": {
+   "pass": false,
+   "role": "REACH",
+   "info": {
+    "L9": "224101184983/1000000000000",
+    "threshold": "23/100",
+    "margin": "-0.005898815017"
+   }
+  },
+  "SCORER_CTRL": {
+   "pass": true,
+   "role": "CORE",
+   "info": {
+    "accepted_nulls": [],
+    "rejected_exact": []
+   }
+  }
+ },
+ "descriptive": {
+  "routes": {
+   "A18": "110286094943/500000000000",
+   "A19": "221880358611/1000000000000",
+   "B16": "27869030763/125000000000",
+   "B17": "224101184983/1000000000000"
+  },
+  "route_fastcert_flags": {
+   "A18": {
+    "identity_guaranteed": true,
+    "exact_replica": true,
+    "options": {
+     "exact_pi_limit": 0,
+     "chunk": 100000,
+     "cap": 20000,
+     "selfcheck": 64,
+     "sabotage": 0
+    }
+   },
+   "A19": {
+    "identity_guaranteed": true,
+    "exact_replica": true,
+    "options": {
+     "exact_pi_limit": 0,
+     "chunk": 100000,
+     "cap": 20000,
+     "selfcheck": 64,
+     "sabotage": 0
+    }
+   },
+   "B16": {
+    "identity_guaranteed": true,
+    "exact_replica": true,
+    "options": {
+     "exact_pi_limit": 0,
+     "chunk": 100000,
+     "cap": 20000,
+     "selfcheck": 64,
+     "sabotage": 0
+    }
+   },
+   "B17": {
+    "identity_guaranteed": true,
+    "exact_replica": true,
+    "options": {
+     "exact_pi_limit": 0,
+     "chunk": 100000,
+     "cap": 20000,
+     "selfcheck": 64,
+     "sabotage": 0
+    }
+   }
+  },
+  "NULL9_theory_free_descriptive": {
+   "quadratic_sc1bar": {
+    "null": "118806522489/500000000000",
+    "L9_above": false
+   },
+   "power_lo_sc1bar": {
+    "null": "114219/500000",
+    "L9_above": false
+   },
+   "power_hi_sc1bar": {
+    "null": "37/160",
+    "L9_above": false
+   },
+   "linear_7_8_updated": {
+    "null": "55028360593/250000000000",
+    "L9_above": true
+   },
+   "quadratic_6_7_8_updated": {
+    "null": "227731652141/1000000000000",
+    "L9_above": false
+   }
+  },
+  "NULL_R_seen_m9_descriptive": {
+   "A18": {
+    "null": "0.220253226584",
+    "value": "110286094943/500000000000",
+    "above_null": true
+   },
+   "A19": {
+    "null": "0.221137951501",
+    "value": "221880358611/1000000000000",
+    "above_null": true
+   },
+   "B16": {
+    "null": "0.222141447143",
+    "value": "27869030763/125000000000",
+    "above_null": true
+   },
+   "B17": {
+    "null": "0.223019185546",
+    "value": "224101184983/1000000000000",
+    "above_null": true
+   }
+  },
+  "L9_route_crosschecked_by_certpy": true,
+  "STEP_8to9_descriptive": {
+   "L9": "224101184983/1000000000000",
+   "L8": "245060990681/1000000000000"
+  }
+ }
+}

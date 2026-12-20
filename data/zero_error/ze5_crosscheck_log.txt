@@ -1,0 +1,35 @@
+T=1 exhaustive states=51 mismatches so far=0
+T=2 exhaustive states=147 mismatches so far=0
+T=3 exhaustive states=242 mismatches so far=0
+T=4 exhaustive states=243 mismatches so far=0
+T=5 exhaustive states=1024 mismatches so far=0
+T=6 exhaustive states=1024 mismatches so far=0
+T=7 exhaustive states=1024 mismatches so far=0
+T=8 boundary-sample states=300 mismatches so far=0
+T=9 boundary-sample states=300 mismatches so far=0
+T=10 boundary-sample states=300 mismatches so far=0
+T=11 boundary-sample states=300 mismatches so far=0
+T=12 boundary-sample states=300 mismatches so far=0
+T=13 boundary-sample states=300 mismatches so far=0
+T=1 reflection symmetry of full table: True  (|F|=7)
+T=2 reflection symmetry of full table: True  (|F|=9)
+T=3 reflection symmetry of full table: True  (|F|=12)
+T=4 reflection symmetry of full table: True  (|F|=19)
+T=5 reflection symmetry of full table: True  (|F|=38)
+T=6 reflection symmetry of full table: True  (|F|=60)
+T=7 reflection symmetry of full table: True  (|F|=116)
+T=8 reflection symmetry of full table: True  (|F|=267)
+T=9 reflection symmetry of full table: True  (|F|=550)
+T=10 reflection symmetry of full table: True  (|F|=1249)
+T=11 reflection symmetry of full table: True  (|F|=3194)
+T=12 reflection symmetry of full table: True  (|F|=7698)
+T=13 reflection symmetry of full table: True  (|F|=20679)
+T=14 reflection symmetry of full table: True  (|F|=58815)
+T=15 reflection symmetry of full table: True  (|F|=160645)
+T=16 reflection symmetry of full table: True  (|F|=459508)
+T=17 reflection symmetry of full table: True  (|F|=1368136)
+T=18 reflection symmetry of full table: True  (|F|=3982396)
+T=19 reflection symmetry of full table: True  (|F|=12096909)
+T=20 reflection symmetry of full table: True  (|F|=37475383)
+TOTAL MISMATCHES 0
+memcap: exit 0, peak 0.73 GB of 3.00 GB cap

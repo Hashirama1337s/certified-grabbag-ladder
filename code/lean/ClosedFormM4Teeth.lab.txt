@@ -1,0 +1,20 @@
+lean: <lab>/zeroerror/lean/closedformm4teeth.lean  sha256 bb16d910c65e120b  13 theorem(s): ClosedFormM4.Nstar_isNstar, ClosedFormM4.nstar_isM4, ClosedFormM4.step, ClosedFormM4.base_vals, ClosedFormM4.ind_step, ClosedFormM4.M4_integer, ClosedFormM4.M4_three, ClosedFormM4.ceil_eq_of, ClosedFormM4.M4_ceil, ClosedFormM4.nstar_M4_integer, ClosedFormM4.nstar_M4_ceil, ClosedFormM4.nstar_M4_mod6, ClosedFormM4.teeth_wrong_parity
+  ok   ClosedFormM4.Nstar_isNstar  axioms: propext, Classical.choice, Quot.sound
+  ok   ClosedFormM4.nstar_isM4  axioms: propext, Classical.choice, Quot.sound
+  ok   ClosedFormM4.step  axioms: propext, Quot.sound
+  ok   ClosedFormM4.base_vals  axioms: propext, Classical.choice, Quot.sound
+  ok   ClosedFormM4.ind_step  axioms: propext, Quot.sound
+  ok   ClosedFormM4.M4_integer  axioms: propext, Classical.choice, Quot.sound
+  ok   ClosedFormM4.M4_three  axioms: propext, Quot.sound
+  ok   ClosedFormM4.ceil_eq_of  axioms: propext, Classical.choice, Quot.sound
+  ok   ClosedFormM4.M4_ceil  axioms: propext, Classical.choice, Quot.sound
+  ok   ClosedFormM4.nstar_M4_integer  axioms: propext, Classical.choice, Quot.sound
+  ok   ClosedFormM4.nstar_M4_ceil  axioms: propext, Classical.choice, Quot.sound
+  ok   ClosedFormM4.nstar_M4_mod6  axioms: propext, Classical.choice, Quot.sound
+  FAIL ClosedFormM4.teeth_wrong_parity  axioms: propext, sorryAx, Classical.choice, Quot.sound
+toolchain: leanprover/lean4:v4.36.0-rc2
+FAIL  lean 871e7f045e  (teeth control: this file MUST fail)
+  - lean exit code 1
+  - 1 error message(s); first: <labdata>\lean\check_bb16d910c65e.lean:288:2: error: omega could not prove the goal:
+  - ClosedFormM4.teeth_wrong_parity depends on non-standard axiom(s): sorryAx
+(rendered from the lab ledger row 871e7f045e; full log kept in the lab)

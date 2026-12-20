@@ -1,0 +1,5 @@
+T=18: window-law count 3982396  |F_T| 3982396  match=True | null drop-widest 4081945, null N(T+4)+1 4011980  controls_fail_as_required=True
+T=19: window-law count 12096909  |F_T| 12096909  match=True | null drop-widest 12128677, null N(T+4)+1 12109009  controls_fail_as_required=True
+T=20: window-law count 37475383  |F_T| 37475383  match=True | null drop-widest 37672415, null N(T+4)+1 37533947  controls_fail_as_required=True
+WINDOW-LAW CHECK PASS
+memcap: exit 0, peak 0.39 GB of 2.00 GB cap
