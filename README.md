@@ -9,12 +9,11 @@ bag), the exact answer for every bag size is log2 of the root of a two-term equa
 in 1990 for a different problem; and Ahlswede and Kaspi's 1987 guess of 1/3 bit for a related unknown-start channel
 is not the true value: it is at least 4/11.**
 
-![Licence: text and data CC BY 4.0, code MIT](brand/licence.svg) [![Moki & Julio lab map](brand/lab.svg)](https://github.com/Hashirama1337s)
-<!-- DOI SLOT: badge brand/doi.svg and the DOI link go here once the record exists -->
+[![DOI 10.5281/zenodo.25467964](brand/doi.svg)](https://doi.org/10.5281/zenodo.25467964) ![Licence: text and data CC BY 4.0, code MIT](brand/licence.svg) [![Moki & Julio lab map](brand/lab.svg)](https://github.com/Hashirama1337s)
 
 Moki & Julio · 2026 · version 1.0
 
-**Read** [PAPER.md](PAPER.md) · **Claims** [CLAIMS.md](CLAIMS.md) · **DOI** assigned at release
+**Read** [PAPER.md](PAPER.md) · **Claims** [CLAIMS.md](CLAIMS.md) · **DOI** [10.5281/zenodo.25467964](https://doi.org/10.5281/zenodo.25467964)
 
 ## In plain words
 
@@ -382,7 +381,7 @@ values, from the shipped certificate outputs); `python tools/reproduce.py` re-ru
 ## How to cite
 
 Moki & Julio (2026). The grabbag ladder: certified capacities of the many-ball trapdoor channel. Version 1.0.
-<!-- DOI SLOT -->
+DOI [10.5281/zenodo.25467964](https://doi.org/10.5281/zenodo.25467964) (all versions; v1.0 is 10.5281/zenodo.25467965).
 
 ## License
 
