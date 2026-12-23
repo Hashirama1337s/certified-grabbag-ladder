@@ -37,7 +37,7 @@ Moki & Julio · 2026 · version 1.0
 **Ceiling line.** These are windows around the answer, not the answer itself. With small errors allowed, no exact value is known for two or more balls, or for one ball if you cannot watch what falls out.
 
 If you want to build on this: [CLAIMS.md](CLAIMS.md) lists every claim with its status, checker and source file;
-[PAPER.md](PAPER.md) has the methods and proofs; "How we would attack the next level" and "Open doors" below say
+[PAPER.md](PAPER.md) has the methods and proofs; "How we would take the next step" and "Open doors" below say
 where to start.
 
 ![Certified brackets for bags of 1 to 9 balls, with and without feedback, and the zero-error capacities with and without feedback](figures/ladder.svg)
@@ -246,7 +246,7 @@ independent solver computed them. Data: `data/atlas.json`.*
     strings differing in at most d(s,s') places on every path (no feedback), so |I_Q(s) - I_Q(s')| <= d(s,s')
     log2(1 + n(K-1)) ([proofs/SLOT-COUPLING.md](proofs/SLOT-COUPLING.md), refereed). Correction welcome.
 - **Proof status.** The Pocket Lemma, Theorem A (window law) and Theorem B (zero-error feedback capacity) are hand
-  proofs, each re-derived by a hostile referee seat, not by a human expert, and not Lean-checked except where
+  proofs, each re-derived by a strict referee seat, not by a human expert, and not Lean-checked except where
   [CLAIMS.md](CLAIMS.md) says so (the recursion facts, the M = 4 closed forms, the 4/11 bound and the one-step
   identities of the Pocket Lemma). Not yet reviewed by a human expert.
 - **Strictness.** The strict fall is certified for 1 to 9 balls only; for every size it is open.
@@ -307,7 +307,7 @@ step down in capacity is at least the rate at which a good code for the bigger b
 inequality, with and without feedback). A second surprise: if errors are not allowed at all and the sender sees the
 outputs, the best rate for every bag size has an exact formula, one that Ahlswede, Ye and Zhang found in 1990 for a
 different, tidy-up problem. For an even number of balls it is simply 2/(M+2) bits. For bags of 1 to 8 balls this
-error-free rate even beats the best rate a blind sender can reach while accepting small errors.
+error-free rate is even higher than the best rate a blind sender can reach while accepting small errors.
 
 **What nobody knew.** To our knowledge (dated searches 2026-12-18 to 2026-12-20), these are the first numerical
 capacity values for any bag of 2 or more balls. Chen and Sakai leave open whether capacity is nonincreasing in the bag
@@ -318,18 +318,18 @@ after Ahlswede and Kaspi's 1987 guess of 1/3 for the unknown-start channel state
 
 **Where we are.** Every floor and ceiling above is certified (exact rational or interval arithmetic, or floating point
 with a proven error bound) by a checker
-program, run inside a test whose pass/fail rules were hashed before it ran. With feedback, each bag size beats the
+program, run inside a test whose pass/fail rules were hashed before it ran. With feedback, each bag size carries more than the
 next by at least <!--n:steps.fb_step.8-->0.001599527124<!--/n--> bit (the narrowest step, 8 to 9 balls); without
 feedback, by at least <!--n:steps.nofb_step_K2.8-->0.000845309464<!--/n--> bit. At every size from 1 to 9 the
 certified feedback floor exceeds the certified no-feedback ceiling, so feedback strictly helps there. The Pocket
-Lemma (every size, not strict) and the zero-error results are hand proofs that a hostile referee seat re-derived;
+Lemma (every size, not strict) and the zero-error results are hand proofs that a strict referee seat re-derived;
 the recursion facts behind the zero-error formula, the four-ball closed forms and the 4/11 bound are checked in Lean.
 Of the thirteen sealed tests, seven predictions held, one held as a certification of a value already seen (GL5B), and
 five FAILED. The misses stay on the record: two feedback floors could not be built at full size; one search went
 backwards; the 9-ball floor twice missed a stretch target of 0.23 (at 0.2200, then at 0.2241, the second time with
 every core item held); one exact count did not finish in time. The strict fall for *every* size is still open.
 
-## How we would attack the next level
+## How we would take the next step
 
 - **The next question.** Is the fall strict at every bag size? The no-feedback step is already bounded above by
   h_b(1/(M+2)) (Lemma G); the missing piece is a matching lower bound on each step, and Lemma G with feedback.

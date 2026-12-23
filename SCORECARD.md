@@ -13,8 +13,8 @@
 | GL4B | new feedback floors M = 5..7 from a second builder | HOLD: 11 of 11 items |
 | GL5 | M = 8, 9 brackets, a finer M = 8 feedback floor, strict step 8 to 9 with feedback | FAILED: the finer M = 8 search went backwards (0.1752), so step 8 to 9 was not certified; 32 of 34 items passed |
 | GL5B | an earlier iterate of the same M = 8 search certifies step 8 to 9 | HOLD: floor at least 0.245060, margin 0.0016 (a certification after the fact, not a prediction) |
-| SC1 | M = 7 and M = 9 feedback floors, the M = 9 floor at least 0.230 | FAILED on the 0.230 target only (0.2200); 13 of 14 items passed, including feedback beating no feedback at M = 9 |
-| SC2 | a finer M = 9 feedback floor beats SC1's 0.220009796735 (core); stretch items: above a linear extrapolation 0.223407, and at least 0.230 | FAILED on the 0.230 stretch target only: new floor 0.224101 (scorer and cert.py agree exactly); all 14 core items and the other stretch item held |
+| SC1 | M = 7 and M = 9 feedback floors, the M = 9 floor at least 0.230 | FAILED on the 0.230 target only (0.2200); 13 of 14 items passed, including feedback above no feedback at M = 9 |
+| SC2 | a finer M = 9 feedback floor lies above SC1's 0.220009796735 (core); stretch items: above a linear extrapolation 0.223407, and at least 0.230 | FAILED on the 0.230 stretch target only: new floor 0.224101 (scorer and cert.py agree exactly); all 14 core items and the other stretch item held |
 | ZE4 | exact zero-error counts at M = 4: N(19..24) = 32, 43, 54, 64, 86, 107 | FAILED on coverage: 32 and 43 confirmed; the solver hit its 8-hour cap at T = 21 |
 | ZE5 | the same counts for T = 21..24, from an independent solver | HOLD: 54, 64, 86, 107 confirmed |
 

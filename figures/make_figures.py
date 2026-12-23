@@ -71,7 +71,7 @@ def ladder():
     ax.set_title("Every rung lower than the one before: certified brackets for bags of 1 to 9 balls",
                  fontsize=12, color=TXT)
     m8 = A["steps"]["fb_step"]["8"]
-    ax.annotate("narrowest gap, 8 to 9 balls with feedback:\nfloor at M = 8 beats ceiling at M = 9 by %s bit" % m8[:7],
+    ax.annotate("narrowest gap, 8 to 9 balls with feedback:\nfloor at M = 8 exceeds ceiling at M = 9 by %s bit" % m8[:7],
                 xy=(8.6, f(A["fb_floor"]["8"]["value"]) - 0.004), xytext=(5.3, 0.50), color=AX, fontsize=10,
                 arrowprops=dict(arrowstyle="->", color=AX, lw=1))
     leg = ax.legend(loc="upper right", frameon=True, fontsize=9.5)

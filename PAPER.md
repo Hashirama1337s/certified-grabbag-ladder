@@ -136,7 +136,7 @@ same for the known-start feedback capacities, C^fb,known_{M+1}(s + e_h) <= C^fb,
 
 The receiver of the M-bag can simulate the (M+1)-bag by causal post-processing of its own outputs, so by data
 processing it can do no worse; Chen and Sakai's Proposition 1 ("merging colors") uses the same template. Fixing the
-coin string costs a factor binom(M+K-1, K-1) in the worst-state error, independent of the block length. A hostile
+coin string costs a factor binom(M+K-1, K-1) in the worst-state error, independent of the block length. A strict
 referee seat re-derived the proof (`referees/REFEREE-POCKET-LEMMA.md`), and the one-step identities of Lemma 1 are
 Lean-checked (`code/lean/pocket/`).
 
@@ -172,14 +172,14 @@ Let a = floor(M/2) + 1, b = ceil(M/2) + 1, and lambda_M > 1 the root of lambda^-
 N*(u) = min over a' + b' = M + 2 of N*(u - a') + N*(u - b').
 
 **Theorem A (window law).** With feedback and a known start, a position (the numbers of live messages at each bag
-state) can be won in T more uses exactly when every interval [i, k] of bag states holds at most N*(T + k - i) live
+state) can be resolved in T more uses exactly when every interval [i, k] of bag states holds at most N*(T + k - i) live
 messages. In particular the largest zero-error codebook is N(T) = N*(T), for every known start.
 
 **Theorem B.** lambda_M^(T-M) <= N(T) <= lambda_M^T, so C0F(M) = log2 lambda_M. For even M, a = b and C0F(M) =
 2/(M+2); M = 1 gives log2 of the golden ratio and M = 3 log2 of the plastic number.
 
 Since log2 lambda_M > 1/(M+1) = C0(M) (Ahlswede and Kaspi 1987, Thm 1), feedback strictly increases the zero-error
-capacity at every M. Theorems A and B are hand proofs re-derived by a hostile referee seat
+capacity at every M. Theorems A and B are hand proofs re-derived by a strict referee seat
 (`referees/REFEREE-ZERO-ERROR-FEEDBACK.md`). Lean checked the recursion facts: the bounds of Theorem B for N*, the
 inequality log2 lambda_M > 1/(M+1), and the M = 4 values below (`code/lean/NstarRecursion.lean`). That N* equals the
 value of the feedback game (Theorem A) is a hand proof, not a Lean result.
@@ -385,7 +385,7 @@ test, failures included, is in `SCORECARD.md`.
 
 - Brackets, not exact values, for every M >= 2.
 - Strictness is certified for M = 1..9 only; for every M it is open.
-- The Pocket Lemma, Theorems A, B and U are hand proofs re-derived by a hostile referee seat; Lean checks only the
+- The Pocket Lemma, Theorems A, B and U are hand proofs re-derived by a strict referee seat; Lean checks only the
   statements named in CLAIMS.md. Not yet reviewed by a human expert.
 - The no-feedback floors use Chen and Sakai's eq. (102), or our slot-coupling bound plus Gallager's coding theorem;
   either way a cited result we have not re-derived (3.4). The feedback floors and all ceilings do not.
@@ -434,7 +434,7 @@ Vanroose 1995 (DOI 10.1109/ISIT.1995.550314), Tamm 1996, 1998 and 2013 (DOI 10.1
 Hajek 2002 (DOI 10.1109/TIT.2002.801405) and Gastpar's 2002 thesis. To our knowledge none of them contains the results
 above; corrections are welcome.
 
-## 6. How we would attack the next level
+## 6. How we would take the next step
 
 - **Question.** Is C_{M+1} < C_M for every M, with and without feedback?
 - **Reuse.** The Pocket Lemma reduces each step to one pocket and one coin; Lemma G bounds the no-feedback step from

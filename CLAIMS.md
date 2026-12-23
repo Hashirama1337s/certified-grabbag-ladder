@@ -2,7 +2,7 @@
 
 ## In plain words
 This file lists each statement the release makes, how sure we are of it, and where to check it. "PROVED" means a
-proof: either a Lean 4 + Mathlib check (the Lean file and theorem are named) or a hand proof that a hostile referee
+proof: either a Lean 4 + Mathlib check (the Lean file and theorem are named) or a hand proof that a strict referee
 re-derived (the referee report is named). "CERTIFIED" means a number fixed by exact or interval arithmetic in a
 checker program, scored inside a pre-registered (sealed) test, and the checker is named. "COMPUTED EXACTLY" means an
 exhaustive integer computation. "OBSERVATION" is something we saw and did not prove. "OPEN" is a question we leave open.
