@@ -1,13 +1,7 @@
 # The grabbag ladder: certified capacities of the many-ball trapdoor channel
 
-**Drop a ball into a bag and a random ball falls out: how much can you say that way? With feedback, and judged by the
-worst starting bag, the two-ball bag carries at least 0.54246 and at most 0.54249 bit per ball. For bags of 1 to 9
-balls we fence in the answer, with and without the sender seeing what came out, between proven floors and ceilings,
-and every rung of the ladder sits strictly below the one before. A short exact argument (one extra pocket and a spinner)
-shows a bigger bag can never do better, for every size. With feedback and zero errors (two colours, known starting
-bag), the exact answer for every bag size is log2 of the root of a two-term equation written by Ahlswede, Ye and Zhang
-in 1990 for a different problem; and Ahlswede and Kaspi's 1987 guess of 1/3 bit for a related unknown-start channel
-is not the true value: it is at least 4/11.**
+**Drop a ball into a bag and a random ball falls out. How much can you say that way? We prove that a bigger bag never carries more, and we pin down the answer between certified limits for bags of 1 to 9 balls.**
+![The grabbag ladder: Put more balls in the bag, and you can never say more with it. 1 to 9 balls, certified limits; no-gain proof at every size.](brand/header.svg)
 
 [![DOI 10.5281/zenodo.25467964](brand/doi.svg)](https://doi.org/10.5281/zenodo.25467964) ![Licence: text and data CC BY 4.0, code MIT](brand/licence.svg) [![Moki & Julio lab map](brand/lab.svg)](https://github.com/Hashirama1337s)
 
@@ -15,62 +9,31 @@ Moki & Julio · 2026 · version 1.0
 
 **Read** [PAPER.md](PAPER.md) · **Claims** [CLAIMS.md](CLAIMS.md) · **DOI** [10.5281/zenodo.25467964](https://doi.org/10.5281/zenodo.25467964)
 
+## At a glance
+
+| | |
+|---|---|
+| **What we found** | A bigger bag never carries more, proved for every size. From 1 to 9 balls, each step down is certified as strict. |
+| **How sure we are** | Every limit is certified by a checker program; the proofs were re-derived by an internal referee. Not yet reviewed by a human expert. |
+| **Still open** | The exact capacity of two or more balls (or of one ball, if you cannot watch what falls out), and whether the fall is strict at every size. |
+
 ## In plain words
 
-**The question.** Put M balls, black and white, in a bag. To send a message you drop one ball of your chosen colour
-in; then one ball, picked at random from all M + 1, falls out, and that is all the receiver sees. With one ball this
-is the "trapdoor channel" that David Blackwell described in 1961, and even that case still has no exact answer
-without feedback. In November 2026 Chen and Sakai showed how the answer shrinks for very big bags, and asked a simple
-question they left open: does a bigger bag always carry less? We asked: for each bag size from 1 to 9, how many
-bits per ball can you actually get through, with and without the sender watching what falls out ("feedback")?
+**The question.** Put black and white balls in a bag. You drop in one ball of the colour you choose, and one ball, picked at random, falls out. That is all your friend sees. How much can you tell them per ball? David Blackwell described the one-ball bag in 1961. In 2026 Chen and Sakai studied bigger bags and left a simple question open: does a bigger bag always carry less?
 
-**The analogy.** Think of a cloakroom where the attendant, each time you hand in a coat, gives a random coat from the
-rack to your friend at the exit. You choose which coat to hand in; your friend sees only the coats that come out. With
-a tiny rack, the coat you just handed in often comes straight back out, and your friend learns a lot about your
-choices. With a big rack your coat is lost among older ones, so the coats coming out say less about what you just did.
-The rack is the bag, and its size is M.
+**The analogy.** Think of a cloakroom. Each time you hand in a coat, the attendant gives your friend a random coat from the rack. With a tiny rack, your own coat often comes straight back out, so your friend learns a lot. With a big rack, it gets lost among older coats.
 
-**The surprise.** A bag with one more ball is *exactly* the smaller bag with a one-ball side pocket and a spinner
-that says "swap" once in every M + 2 turns on average: when it says swap, the ball falling out of the small bag goes
-into the pocket and the pocket ball comes out instead. The outputs have exactly the same statistics, feedback
-included. So a bigger bag can never carry more, for every size at once (the "Pocket Lemma"; the proof follows the
-template of Chen and Sakai's own Proposition 1, and the pocket is the ingredient we add). Stack the trick and a bag
-of M balls is a clean wire followed by M pockets with spinners 1/2, 1/3, ..., 1/(M+1); Blackwell's trapdoor channel
-is a clean wire, one pocket and a fair coin. The pocket never loses a colour, only *when* balls come out, and each
-step down in capacity is at least the rate at which a good code for the bigger bag gives those swap times away (an
-inequality, with and without feedback). A second surprise: if errors are not allowed at all and the sender sees the
-outputs, the best rate for every bag size has an exact formula, one that Ahlswede, Ye and Zhang found in 1990 for a
-different, tidy-up problem. For an even number of balls it is simply 2/(M+2) bits. For bags of 1 to 8 balls this
-error-free rate even beats the best rate a blind sender can reach while accepting small errors.
+**The surprise.** A bag with one more ball is *exactly* the smaller bag with a one-ball side pocket and a spinner that sometimes says "swap". The swaps can only blur the message, so a bigger bag never carries more, at any size.
 
-**What nobody knew.** To our knowledge (dated searches 2026-12-18 to 2026-12-20), these are the first numerical
-capacity values for any bag of 2 or more balls. Chen and Sakai leave open whether capacity is nonincreasing in the bag
-size; they show that for big bags feedback raises capacity by at most a constant factor, and leave open whether the
-ratio of the two capacities tends to 1. To our knowledge no published bound decides whether feedback helps at all
-for a bag of 2 or more balls under the worst start. To our knowledge, no work
-after Ahlswede and Kaspi's 1987 guess of 1/3 for the unknown-start channel states or bounds it.
+**What nobody knew.** To our knowledge, these are the first capacity numbers for any bag of two or more balls. We also show that a 1987 guess by Ahlswede and Kaspi, for a related channel (no errors allowed, starting bag unknown), is too low: they guessed 1/3 of a bit, and the true value is at least 4/11.
 
-**Where we are.** Every floor and ceiling below is certified (exact rational or interval arithmetic, or floating point
-with a proven error bound) by a checker
-program, run inside a test whose pass/fail rules were hashed before it ran. With feedback, each bag size beats the
-next by at least <!--n:steps.fb_step.8-->0.001599527124<!--/n--> bit (the narrowest step, 8 to 9 balls); without
-feedback, by at least <!--n:steps.nofb_step_K2.8-->0.000845309464<!--/n--> bit. At every size from 1 to 9 the
-certified feedback floor exceeds the certified no-feedback ceiling, so feedback strictly helps there. The Pocket
-Lemma (every size, not strict) and the zero-error results are hand proofs that a hostile referee seat re-derived;
-the recursion facts behind the zero-error formula, the four-ball closed forms and the 4/11 bound are checked in Lean.
-Of the thirteen sealed tests, seven predictions held, one held as a certification of a value already seen (GL5B), and
-five FAILED. The misses stay on the record: two feedback floors could not be built at full size; one search went
-backwards; the 9-ball floor twice missed a stretch target of 0.23 (at 0.2200, then at 0.2241, the second time with
-every core item held); one exact count did not finish in time. The strict fall for *every* size is still open.
+**Where we are.** We have certified limits for 1 to 9 balls, whether or not you can watch what falls out (engineers call that feedback), judged by the worst starting bag. Watching helps at every one of those sizes. Of thirteen sealed tests, seven predictions held, one check of a value already seen held, and five failed. The failures stay on the page.
 
-**Why it matters.** Channels that remember their past are everywhere: molecules in a cell, buffers in a network,
-queues. The bag is the cleanest model of that memory, and it has resisted exact answers since 1961. Certified numbers
-turn guesses into checkable facts, and the tools that made them are shipped here for the next bag.
+**Why it matters.** Channels that remember their past are everywhere, from molecules in a cell to queues in a network. The bag is one of the cleanest models of that memory.
 
 **Magic-trick line.** A bag of ten balls is secretly a bag of nine balls, one pocket and one 1-in-11 spinner.
 
-**Ceiling line.** Brackets, not exact values: we do not know the Shannon capacity of any bag of two or more balls,
-only a window around it, and the strict fall for every bag size, and the unknown-start zero-error capacities, remain open.
+**Ceiling line.** These are windows around the answer, not the answer itself. With small errors allowed, no exact value is known for two or more balls, or for one ball if you cannot watch what falls out.
 
 If you want to build on this: [CLAIMS.md](CLAIMS.md) lists every claim with its status, checker and source file;
 [PAPER.md](PAPER.md) has the methods and proofs; "How we would attack the next level" and "Open doors" below say
@@ -325,6 +288,45 @@ values, from the shipped certificate outputs); `python tools/reproduce.py` re-ru
   feedback capacity of the bag and the window law. At one ball the value, log2 of the golden ratio, is Permuter, Cuff,
   Van Roy and Weissman's (2007/2008).
 - The bag channel, its worst-start convention and the monotonicity question are Chen and Sakai's (arXiv 2611.24700).
+
+## The longer story
+
+The short version above leaves out details, credits and exact search dates. Here they are in full.
+
+**The claim in full.** Drop a ball into a bag and a random ball falls out: how much can you say that way? With feedback, and judged by the worst starting bag, the two-ball bag carries at least 0.54246 and at most 0.54249 bit per ball. For bags of 1 to 9 balls we fence in the answer, with and without the sender seeing what came out, between proven floors and ceilings, and every rung of the ladder sits strictly below the one before. A short exact argument (one extra pocket and a spinner) shows a bigger bag can never do better, for every size. With feedback and zero errors (two colours, known starting bag), the exact answer for every bag size is log2 of the root of a two-term equation written by Ahlswede, Ye and Zhang in 1990 for a different problem; and Ahlswede and Kaspi's 1987 guess of 1/3 bit for a related unknown-start channel is not the true value: it is at least 4/11.
+
+**The surprise.** A bag with one more ball is *exactly* the smaller bag with a one-ball side pocket and a spinner
+that says "swap" once in every M + 2 turns on average: when it says swap, the ball falling out of the small bag goes
+into the pocket and the pocket ball comes out instead. The outputs have exactly the same statistics, feedback
+included. So a bigger bag can never carry more, for every size at once (the "Pocket Lemma"; the proof follows the
+template of Chen and Sakai's own Proposition 1, and the pocket is the ingredient we add). Stack the trick and a bag
+of M balls is a clean wire followed by M pockets with spinners 1/2, 1/3, ..., 1/(M+1); Blackwell's trapdoor channel
+is a clean wire, one pocket and a fair coin. The pocket never loses a colour, only *when* balls come out, and each
+step down in capacity is at least the rate at which a good code for the bigger bag gives those swap times away (an
+inequality, with and without feedback). A second surprise: if errors are not allowed at all and the sender sees the
+outputs, the best rate for every bag size has an exact formula, one that Ahlswede, Ye and Zhang found in 1990 for a
+different, tidy-up problem. For an even number of balls it is simply 2/(M+2) bits. For bags of 1 to 8 balls this
+error-free rate even beats the best rate a blind sender can reach while accepting small errors.
+
+**What nobody knew.** To our knowledge (dated searches 2026-12-18 to 2026-12-20), these are the first numerical
+capacity values for any bag of 2 or more balls. Chen and Sakai leave open whether capacity is nonincreasing in the bag
+size; they show that for big bags feedback raises capacity by at most a constant factor, and leave open whether the
+ratio of the two capacities tends to 1. To our knowledge no published bound decides whether feedback helps at all
+for a bag of 2 or more balls under the worst start. To our knowledge, no work
+after Ahlswede and Kaspi's 1987 guess of 1/3 for the unknown-start channel states or bounds it.
+
+**Where we are.** Every floor and ceiling above is certified (exact rational or interval arithmetic, or floating point
+with a proven error bound) by a checker
+program, run inside a test whose pass/fail rules were hashed before it ran. With feedback, each bag size beats the
+next by at least <!--n:steps.fb_step.8-->0.001599527124<!--/n--> bit (the narrowest step, 8 to 9 balls); without
+feedback, by at least <!--n:steps.nofb_step_K2.8-->0.000845309464<!--/n--> bit. At every size from 1 to 9 the
+certified feedback floor exceeds the certified no-feedback ceiling, so feedback strictly helps there. The Pocket
+Lemma (every size, not strict) and the zero-error results are hand proofs that a hostile referee seat re-derived;
+the recursion facts behind the zero-error formula, the four-ball closed forms and the 4/11 bound are checked in Lean.
+Of the thirteen sealed tests, seven predictions held, one held as a certification of a value already seen (GL5B), and
+five FAILED. The misses stay on the record: two feedback floors could not be built at full size; one search went
+backwards; the 9-ball floor twice missed a stretch target of 0.23 (at 0.2200, then at 0.2241, the second time with
+every core item held); one exact count did not finish in time. The strict fall for *every* size is still open.
 
 ## How we would attack the next level
 
