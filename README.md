@@ -1,6 +1,7 @@
 # The grabbag ladder: certified capacities of the many-ball trapdoor channel
 
 **Drop a ball into a bag and a random ball falls out. How much can you say that way? We prove that a bigger bag never carries more, and we pin down the answer between certified limits for bags of 1 to 9 balls.**
+
 ![The grabbag ladder: Put more balls in the bag, and you can never say more with it. 1 to 9 balls, certified limits; no-gain proof at every size.](brand/header.svg)
 
 [![DOI 10.5281/zenodo.25467964](brand/doi.svg)](https://doi.org/10.5281/zenodo.25467964) ![Licence: text and data CC BY 4.0, code MIT](brand/licence.svg) [![Moki & Julio lab map](brand/lab.svg)](https://github.com/Hashirama1337s)
