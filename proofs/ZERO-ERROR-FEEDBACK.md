@@ -207,7 +207,8 @@ interval types occur: 3 for M = 1, 6 for M = 2.)
 | 3 | 1 1 1 1 1 1 2 2 2 2 4 4 6 | | one seat only |
 
 **Conjecture C3.** C0F_unk(M) = C0F(M): an unknown bag costs only a bounded number of uses. Evidence only: N_unk/N
-is flat at 0.81, 0.82, 0.84 for M = 1 (T = 8..10) and 0.44, 0.42, 0.44 for M = 2 (T = 10..12). The guess
+is 0.50, 0.51, 0.52 for M = 1 (T = 8..10) and 0.44, 0.42, 0.44 for M = 2 (T = 10..12). (Corrected 23 December 2026: the
+M = 1 ratios were printed as 0.81, 0.82, 0.84, taken against N(T-1) by mistake; the tables were right.) The guess
 "N_unk(T) >= N(T-M-1)" fails at M = 3, T = 13 (6 < 7; one seat only), and rigid intervals break Lemma 3's freedom to
 split a cell, so the known-bag proof does not extend directly.
 
